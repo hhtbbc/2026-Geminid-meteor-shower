@@ -1,0 +1,16 @@
+local 133.0.6943.0 fonts true
+{
+  images: 6,
+  rows: 28,
+  labels: 13,
+  width: 1390,
+  screen: 1390,
+  scope: 'in',
+  active: '9153'
+}
+view 768 768
+view 412 412
+view 390 390
+view 360 360
+view 320 320
+OK 28 events 11 local links

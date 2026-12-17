@@ -1,0 +1,16 @@
+{
+  "track": "9204b",
+  "measured_offsets_before": [
+    -45,
+    28
+  ],
+  "measured_offsets_final": [
+    -35,
+    28
+  ],
+  "sideband_peak_of_detached_signal": 2.7,
+  "mask_components_above_0_5_percent_before": 2,
+  "mask_components_after": 1,
+  "affected_pixels_after_review": 8602,
+  "no_change_to_other_mapped_layers": true
+}

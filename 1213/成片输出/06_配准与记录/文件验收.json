@@ -1,0 +1,512 @@
+{
+  "inputs": {
+    "archive": {
+      "filename": "1213.zip",
+      "bytes": 1236264722,
+      "sha256": "7b2450175400bdc39eb58bc0559f3284b0b963123351fa0b0e17ef911f932106"
+    },
+    "raw": [
+      {
+        "filename": "C5A08235.ARW",
+        "bytes": 68997120,
+        "sha256": "e0ff24a53282964c04a17f6e9c2ecbe774d055b0946a256e084abdc750ff9a63",
+        "crc32": "1350842f"
+      },
+      {
+        "filename": "C5A08246.ARW",
+        "bytes": 70393856,
+        "sha256": "8957f24cc35226670c81f71e590f08940fee5bd7a30d5ebdfcb2d7d54d5c926a",
+        "crc32": "fedd1cc8"
+      },
+      {
+        "filename": "C5A08248.ARW",
+        "bytes": 70418432,
+        "sha256": "a001af76fd706fc602b8eb4a3ad13d1a6b0ec366a608576e36f3eea2b94b3482",
+        "crc32": "f933fbe2"
+      },
+      {
+        "filename": "C5A08385.ARW",
+        "bytes": 70377472,
+        "sha256": "ccd1cc873045fa239c23a57ba65c06672c38ee33924e12376a06c529f4e1bf3f",
+        "crc32": "a79e4279"
+      },
+      {
+        "filename": "C5A08415.ARW",
+        "bytes": 70385664,
+        "sha256": "86f849a3eff7de9192c86a5f4903c249a55fb322e34ea33669e650bed831e522",
+        "crc32": "a6351358"
+      },
+      {
+        "filename": "C5A08542.ARW",
+        "bytes": 70385664,
+        "sha256": "fdee28c69d3e7e0b22ff4065d2d5c702e1b0a5a2b2cee3be908f8f6e9ba0d985",
+        "crc32": "c438bec4"
+      },
+      {
+        "filename": "C5A08543.ARW",
+        "bytes": 70397952,
+        "sha256": "a422adf350e7e4cf715e28b9be91c3454a07631ea179765e19e3823246470a45",
+        "crc32": "4f7e7b80"
+      },
+      {
+        "filename": "C5A08575.ARW",
+        "bytes": 70389760,
+        "sha256": "9e532013b619647c3cd6a547ca1be45abc79d4dbd3723b4311fb36750958e273",
+        "crc32": "2d99a47c"
+      },
+      {
+        "filename": "C5A08619.ARW",
+        "bytes": 70348800,
+        "sha256": "172c8553e9adf264763dfc7c5437ec467fa68bba9e7b91d54db8fe54b1bc7f36",
+        "crc32": "9ec5fb03"
+      },
+      {
+        "filename": "C5A08636.ARW",
+        "bytes": 70443008,
+        "sha256": "5faf9903eb74522c1f07fe6a63aeb6d7f184f688c080720ad8ab71651ba198a5",
+        "crc32": "b80dea11"
+      },
+      {
+        "filename": "C5A08778.ARW",
+        "bytes": 70377472,
+        "sha256": "16301cbdb77af4b887bd38cb2015897cca4a0ea6139c18419bc5bda668a88409",
+        "crc32": "82711d57"
+      },
+      {
+        "filename": "C5A08953.ARW",
+        "bytes": 70311936,
+        "sha256": "c904dcc3081d5abeb60b1e39b4b527b73c7c15cc8c63de8abba9492ff5198e0e",
+        "crc32": "2d0eef35"
+      },
+      {
+        "filename": "C5A09009.ARW",
+        "bytes": 70324224,
+        "sha256": "18fd3d4954e8d6fb534b591bde8ea328368b2efe193e1d23c0e351305c5a6a3a",
+        "crc32": "4aa0774b"
+      },
+      {
+        "filename": "C5A09022.ARW",
+        "bytes": 70365184,
+        "sha256": "4c539c30e6e47697f99830cf9b868107db9190e0ce943c4c77cbec330d22cc7d",
+        "crc32": "02ec9499"
+      },
+      {
+        "filename": "C5A09067.ARW",
+        "bytes": 70332416,
+        "sha256": "61029bcf1b48a29c9f80a7a5a470e0a8fb3b5d2afb523d82eedc5cd9ea34af62",
+        "crc32": "8f86a94a"
+      },
+      {
+        "filename": "C5A09073.ARW",
+        "bytes": 70365184,
+        "sha256": "e6f32906a5211d6f09d3cd7f4a2f82c61ffd3223f03b3be76b5908b6bcb51834",
+        "crc32": "d662f377"
+      },
+      {
+        "filename": "C5A09131.ARW",
+        "bytes": 70295552,
+        "sha256": "90911e76682e2297612465a4dcf9f0a445652c833978580a24e8d21555ec8a72",
+        "crc32": "98126869"
+      },
+      {
+        "filename": "C5A09153.ARW",
+        "bytes": 70311936,
+        "sha256": "88dca4b0e606ef6293d484968cc7c0666149fbba17d0ceecfebca82c74f7c796",
+        "crc32": "c355d552"
+      },
+      {
+        "filename": "C5A09173.ARW",
+        "bytes": 70369280,
+        "sha256": "d0fe09fe4dd04849e6553019add9177f26799cb1e151b0fa1f0a3f12c5ae4931",
+        "crc32": "3f499628"
+      },
+      {
+        "filename": "C5A09192.ARW",
+        "bytes": 70377472,
+        "sha256": "944c3d21c9d72c9f7b3d82d7c3e4a18dc5b80077126c49a2a697a078aa7c2eae",
+        "crc32": "9ca1ccc0"
+      },
+      {
+        "filename": "C5A09204.ARW",
+        "bytes": 70369280,
+        "sha256": "c11ac08104ed4ccdcc1c495cf7ee8964fbeea74ecfbf7530067b9d4808d30530",
+        "crc32": "8374403b"
+      },
+      {
+        "filename": "C5A09207.ARW",
+        "bytes": 70307840,
+        "sha256": "2596bd39d1ab531718c8ee410c3f9c705c17feca9fccdb2d686adb03070e0dc9",
+        "crc32": "ea7bef66"
+      },
+      {
+        "filename": "C5A09222.ARW",
+        "bytes": 70361088,
+        "sha256": "5ae2e53551dcca09008ed9f88825d580038292c858fae2cfefd92f05432d2206",
+        "crc32": "cd7f5438"
+      },
+      {
+        "filename": "DSC08796.ARW",
+        "bytes": 85828608,
+        "sha256": "f0bf5c15918c3617aac1905ebf2aa917135025115974866195cc6760df673f86",
+        "crc32": "c20efe97"
+      }
+    ]
+  },
+  "primary": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "01_Geminids_ProPhoto_16bit.tif",
+    "bytes": 190427563,
+    "sha256": "527315b5d7fd56cd715384b390021af3bdfa45d54b93875b51a33d041467ac59",
+    "icc": "ProPhoto RGB",
+    "icc_sha256": "9a1d3fedfe33c64d4995cbbc74a96ad36e6905aedfbdc0c31b57858a3d160de5",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        1248,
+        63819
+      ],
+      [
+        1379,
+        62990
+      ],
+      [
+        1720,
+        65180
+      ]
+    ],
+    "distinct_sample_values": [
+      60111,
+      60091,
+      62100
+    ]
+  },
+  "secondary": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "02_Geminids_AdobeRGB_16bit.tif",
+    "bytes": 195194883,
+    "sha256": "f6ba3e85dd27aafe43860a543b8dc74c35881da5756aaef3f84bede5a8aad2a8",
+    "icc": "Adobe RGB (1998) compatible",
+    "icc_sha256": "d30633f21afd1d254d0268a2a1502df257f37ec76dcf9c38b173f9bddaa4c805",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        2850,
+        64181
+      ],
+      [
+        3244,
+        63283
+      ],
+      [
+        3574,
+        65437
+      ]
+    ],
+    "distinct_sample_values": [
+      59402,
+      59267,
+      60954
+    ]
+  },
+  "cross_profile": {
+    "tool": "LittleCMS, RGB16, relative colorimetric, no optimisation",
+    "pixel_count": 423201,
+    "sRGB_difference_16bit_percentile_50_95_99_100": [
+      1.0,
+      5.0,
+      8.0,
+      19.0
+    ],
+    "ProPhoto_to_Adobe_code_error_50_95_99_100": [
+      1.0,
+      3.0,
+      4.0,
+      13.0
+    ]
+  },
+  "jpeg": {
+    "filename": "03_Geminids_sRGB.jpg",
+    "bytes": 15328178,
+    "sha256": "f20a8e5d7f1c35e4f79a5e8c7f3788c22a50d86b7fd51b02bb1316030035a465",
+    "width": 7952,
+    "height": 5304,
+    "channels": 3,
+    "icc": "sRGB built-in",
+    "bits": 8,
+    "format": "JPEG",
+    "mean_error": 0.6219828239168546,
+    "max_error": 11
+  },
+  "layers": {
+    "filename": "04_Geminids_16bit.psd",
+    "bytes": 656080304,
+    "sha256": "60147824ef10db43cb86eea6fc0b817fb3255169444778d259cb07882e58472a",
+    "format": "PSD",
+    "depth": 16,
+    "icc": "ProPhoto RGB",
+    "width": 7952,
+    "height": 5304,
+    "has_merged": true,
+    "merged_equals_ProPhoto_TIFF": true,
+    "independent_layer_reblend_max_error_16bit": 1,
+    "reblend_nonidentical_samples": 27347,
+    "top_layers": [
+      "01  地景 · DSC08796",
+      "02  星空 · DSC08796",
+      "03  流星 · 13 条",
+      "备选 · 3 条弱候选（默认隐藏）",
+      "04  整体调色 · 曲线"
+    ],
+    "meteors": [
+      {
+        "name": "8385  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          4229,
+          1862,
+          4515,
+          2120
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "8543  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          4844,
+          2125,
+          5067,
+          2293
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "8575  流星 · 右缘",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          6978,
+          1429,
+          7952,
+          1610
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "8619  群属未定",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          1919,
+          2025,
+          2315,
+          2462
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "8953  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          4465,
+          1360,
+          4747,
+          1470
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "9067  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          4539,
+          1739,
+          4806,
+          1909
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "9131  群属未定 · 右缘",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          7067,
+          536,
+          7952,
+          1131
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "9153  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          5379,
+          1491,
+          5997,
+          1689
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "9192  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          1772,
+          547,
+          1994,
+          633
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "9204  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          4363,
+          1298,
+          4650,
+          1405
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "9204b  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          490,
+          1748,
+          764,
+          1870
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "9207  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          2220,
+          2859,
+          2313,
+          3083
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "9222  流星",
+        "enabled": true,
+        "blend": "Screen",
+        "box_xyxy": [
+          3150,
+          2270,
+          3189,
+          2535
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "8543b  待复核",
+        "enabled": false,
+        "blend": "Screen",
+        "box_xyxy": [
+          1542,
+          1770,
+          1657,
+          1863
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "8248b  待复核",
+        "enabled": false,
+        "blend": "Screen",
+        "box_xyxy": [
+          3483,
+          2060,
+          3670,
+          2107
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      },
+      {
+        "name": "8248c  待复核",
+        "enabled": false,
+        "blend": "Screen",
+        "box_xyxy": [
+          6815,
+          768,
+          7052,
+          807
+        ],
+        "has_user_mask": true,
+        "has_transparency": true
+      }
+    ],
+    "nonzero_y_min_max": [
+      540,
+      3082
+    ],
+    "changed_pixels": 128036,
+    "off_mask_pixels": 0,
+    "max_mask_overlap": 1
+  }
+}

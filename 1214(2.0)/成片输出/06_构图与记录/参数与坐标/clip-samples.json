@@ -1,0 +1,398 @@
+{
+  "9457": {
+    "samples": 1413,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 5697
+  },
+  "9564": {
+    "samples": 2012,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 3840
+  },
+  "9632": {
+    "samples": 1330,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 2520
+  },
+  "9742": {
+    "samples": 681,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 4756
+  },
+  "9771": {
+    "samples": 857,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 2550
+  },
+  "9783": {
+    "samples": 1033,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 11421
+  },
+  "9788": {
+    "samples": 1546,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 2331
+  },
+  "9812": {
+    "samples": 2531,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 5489
+  },
+  "9844": {
+    "samples": 1840,
+    "clip_RGGB": [
+      0,
+      2,
+      2,
+      0
+    ],
+    "saturated_count": 4,
+    "highest_code": 16383
+  },
+  "9873": {
+    "samples": 2411,
+    "clip_RGGB": [
+      0,
+      2,
+      2,
+      2
+    ],
+    "saturated_count": 6,
+    "highest_code": 16383
+  },
+  "9880": {
+    "samples": 2462,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 6342
+  },
+  "9889": {
+    "samples": 717,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 3398
+  },
+  "9955": {
+    "samples": 1176,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 15141
+  },
+  "0001": {
+    "samples": 1042,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 5566
+  },
+  "0002": {
+    "samples": 1466,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 3724
+  },
+  "0013": {
+    "samples": 2758,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 4936
+  },
+  "0025": {
+    "samples": 1205,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 4457
+  },
+  "0034": {
+    "samples": 1564,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 8671
+  },
+  "0048": {
+    "samples": 1453,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 3261
+  },
+  "0048b": {
+    "samples": 1099,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 4164
+  },
+  "0064": {
+    "samples": 1155,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 12933
+  },
+  "0096": {
+    "samples": 1295,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 3321
+  },
+  "0116": {
+    "samples": 1513,
+    "clip_RGGB": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "saturated_count": 2,
+    "highest_code": 16383
+  },
+  "0126": {
+    "samples": 2130,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 4567
+  },
+  "0139": {
+    "samples": 1787,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 9856
+  },
+  "0177": {
+    "samples": 3601,
+    "clip_RGGB": [
+      65,
+      197,
+      191,
+      82
+    ],
+    "saturated_count": 535,
+    "highest_code": 16383
+  },
+  "0190": {
+    "samples": 1682,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 3687
+  },
+  "0253": {
+    "samples": 2279,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 6627
+  },
+  "0274": {
+    "samples": 1630,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 3193
+  },
+  "0316": {
+    "samples": 1295,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 2459
+  },
+  "0316b": {
+    "samples": 521,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 4034
+  },
+  "0321": {
+    "samples": 699,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 2378
+  },
+  "0401": {
+    "samples": 1552,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 5436
+  },
+  "0479": {
+    "samples": 827,
+    "clip_RGGB": [
+      0,
+      4,
+      2,
+      0
+    ],
+    "saturated_count": 6,
+    "highest_code": 16383
+  },
+  "0497": {
+    "samples": 2589,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 5074
+  },
+  "0551": {
+    "samples": 923,
+    "clip_RGGB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "saturated_count": 0,
+    "highest_code": 3555
+  }
+}

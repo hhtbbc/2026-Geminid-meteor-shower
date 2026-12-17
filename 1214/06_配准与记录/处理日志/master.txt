@@ -1,0 +1,18 @@
+0 of 5304 time 1.5
+960 of 5304 time 6.44
+1920 of 5304 time 10.83
+2880 of 5304 time 15.13
+3840 of 5304 time 19.51
+4800 of 5304 time 23.91
+Finished layers 25.83752679824829
+1 9742 [0, 0, 105, 142] 6407 0.18579719960689545
+2 9783 [4178, 793, 4577, 1224] 14658 0.8073053956031799
+3 9873 [6096, 367, 7553, 1098] 67037 0.9100339412689209
+4 9955 [3550, 122, 4041, 633] 18387 0.9527374505996704
+5 0139 [6438, 0, 6944, 169] 16931 0.6842918992042542
+6 0479 [633, 0, 902, 509] 19978 0.9515285491943359
+Nonzero composited pixels: 143398 sum separate: 143398 16b total delta 2826440831
+Merged 16-bit ready
+Finished /workspace/data/szzlxy/1214/.work/../成片输出/01_Geminids_ProPhoto_16bit.tif 177696659
+Finished /workspace/data/szzlxy/1214/.work/../成片输出/02_Geminids_AdobeRGB_16bit.tif 184267065
+Finished /workspace/data/szzlxy/1214/.work/../成片输出/03_Geminids_sRGB.jpg 11004837

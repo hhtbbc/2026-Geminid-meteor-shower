@@ -1,0 +1,230 @@
+{
+  "9742": {
+    "joint": {
+      "points": 75,
+      "peak_to_surround_std": 28.471155138223114,
+      "offset_source_xy": [
+        0.08417453336406396,
+        0.16728181998843045
+      ],
+      "approx_offset_base_xy": [
+        0.11375362389469501,
+        1.1130424077459224
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.10638600904137208,
+        0.18502878158527167
+      ],
+      "mean_profile_peak": 3.4234694108272774,
+      "excluded_training_points": false
+    },
+    "unused": {
+      "points": 41,
+      "peak_to_surround_std": 9.34261175974389,
+      "offset_source_xy": [
+        0.12187815596652102,
+        0.8622308039787958
+      ],
+      "approx_offset_base_xy": [
+        -0.9029717232021994,
+        4.849688860054812
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.24501068950285015,
+        0.4730647560713409
+      ],
+      "mean_profile_peak": 1.8687509110579528,
+      "excluded_training_points": true
+    }
+  },
+  "9783": {
+    "joint": {
+      "points": 952,
+      "peak_to_surround_std": 61.83417584494975,
+      "offset_source_xy": [
+        -0.09638862019484558,
+        -0.041854138036725386
+      ],
+      "approx_offset_base_xy": [
+        -0.09257229139757328,
+        -0.5065637617391303
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.049359645780915756,
+        0.08765481487708185
+      ],
+      "mean_profile_peak": 2.246407231915922,
+      "excluded_training_points": false
+    },
+    "unused": {
+      "points": 524,
+      "peak_to_surround_std": 25.92704321097418,
+      "offset_source_xy": [
+        -0.1598115568836004,
+        -0.07359451009541705
+      ],
+      "approx_offset_base_xy": [
+        -0.14556398206150334,
+        -0.8525676184134454
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.09529767516673099,
+        0.1531404704801753
+      ],
+      "mean_profile_peak": 1.3574863877687284,
+      "excluded_training_points": true
+    }
+  },
+  "9873": {
+    "joint": {
+      "points": 693,
+      "peak_to_surround_std": 50.89640661740423,
+      "offset_source_xy": [
+        -0.22854971023309165,
+        0.017594395593086058
+      ],
+      "approx_offset_base_xy": [
+        -0.42585070853419893,
+        -1.0906790439686063
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.04370688355640968,
+        0.07446486913181952
+      ],
+      "mean_profile_peak": 2.612926297992979,
+      "excluded_training_points": false
+    },
+    "unused": {
+      "points": 374,
+      "peak_to_surround_std": 28.7658488918261,
+      "offset_source_xy": [
+        -0.243980862793004,
+        -0.010382088320164129
+      ],
+      "approx_offset_base_xy": [
+        -0.35202952262761755,
+        -1.2155622111455529
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.07779149546278058,
+        0.141991353329248
+      ],
+      "mean_profile_peak": 1.8452819074584976,
+      "excluded_training_points": true
+    }
+  },
+  "9955": {
+    "joint": {
+      "points": 729,
+      "peak_to_surround_std": 54.65882894302192,
+      "offset_source_xy": [
+        -0.05585539252401283,
+        0.002839070535748057
+      ],
+      "approx_offset_base_xy": [
+        -0.13297618560591218,
+        -0.2066298593516649
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.03958751659055046,
+        0.07417192386444023
+      ],
+      "mean_profile_peak": 2.6654784289737417,
+      "excluded_training_points": false
+    },
+    "unused": {
+      "points": 416,
+      "peak_to_surround_std": 25.410806598244832,
+      "offset_source_xy": [
+        0.005996317408491534,
+        0.003966149525126872
+      ],
+      "approx_offset_base_xy": [
+        0.002595068123355304,
+        0.03491555449505768
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.08356177061211259,
+        0.1526198523162854
+      ],
+      "mean_profile_peak": 1.6192593494217091,
+      "excluded_training_points": true
+    }
+  },
+  "0139": {
+    "joint": {
+      "points": 381,
+      "peak_to_surround_std": 45.067916515998704,
+      "offset_source_xy": [
+        -0.14192833910022382,
+        0.01727703123755875
+      ],
+      "approx_offset_base_xy": [
+        -0.2790263753868203,
+        -0.6877256632632225
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.0482220005497577,
+        0.0968066682381519
+      ],
+      "mean_profile_peak": 3.1757279629380264,
+      "excluded_training_points": false
+    },
+    "unused": {
+      "points": 202,
+      "peak_to_surround_std": 26.776973250261637,
+      "offset_source_xy": [
+        -0.14008164954685196,
+        -0.03565883368874436
+      ],
+      "approx_offset_base_xy": [
+        -0.06054741163870858,
+        -0.7700216714740122
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.08695966827848312,
+        0.17636767826025765
+      ],
+      "mean_profile_peak": 2.118860524134876,
+      "excluded_training_points": true
+    }
+  },
+  "0479": {
+    "joint": {
+      "points": 213,
+      "peak_to_surround_std": 32.66770179257074,
+      "offset_source_xy": [
+        -0.057621747562820916,
+        -0.007252108030666016
+      ],
+      "approx_offset_base_xy": [
+        -0.20842148858673681,
+        -0.23735191062257854
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.06707619912730477,
+        0.11550441766180633
+      ],
+      "mean_profile_peak": 3.489195584742753,
+      "excluded_training_points": false
+    },
+    "unused": {
+      "points": 124,
+      "peak_to_surround_std": 15.349631076296903,
+      "offset_source_xy": [
+        -0.2516787343271296,
+        -0.06640107132779864
+      ],
+      "approx_offset_base_xy": [
+        -0.81467884375229,
+        -1.1796349313967198
+      ],
+      "resample_sensitivity_p50p90_source_px": [
+        0.13053700893630932,
+        0.22743923746138664
+      ],
+      "mean_profile_peak": 1.673092958449256,
+      "excluded_training_points": true
+    }
+  }
+}

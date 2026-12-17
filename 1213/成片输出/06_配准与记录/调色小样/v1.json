@@ -1,0 +1,14 @@
+{
+ "vignette": 0.52,
+ "sky_level": 0.0246,
+ "sky_pow": 1.78,
+ "sky_sat": 1.13,
+ "skyred": 0.956,
+ "skyblue": 1.049,
+ "contrast": 1.7,
+ "stars": 1.15,
+ "stcolor": 0.65,
+ "land_gain": 1.12,
+ "meteor": 1.0,
+ "mcolor": 0.8
+}

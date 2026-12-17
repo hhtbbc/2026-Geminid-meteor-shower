@@ -1,0 +1,172 @@
+{
+  "preset": {
+    "vignette": 0.37,
+    "sky_level": 0.0142,
+    "sky_pow": 1.61,
+    "sky_sat": 1.04,
+    "skyred": 0.963,
+    "skyblue": 1.085,
+    "contrast": 1.6,
+    "stars": 1.39,
+    "stcolor": 0.66,
+    "land_gain": 1.255,
+    "meteor": 0.395,
+    "mcolor": 0.95,
+    "mpow": 1.17,
+    "spot_pow": 1.13,
+    "starcurve": 1.21,
+    "land_sat": 0.69,
+    "shadow": 0.00116,
+    "context": "winter",
+    "roll": 2.04,
+    "sky_floor": 0.00072,
+    "shoulder": 1.4,
+    "land_level": 0.0315,
+    "land_pow": 1.295,
+    "shadowblue": 0.14,
+    "shadowred": 0.045,
+    "neutral": 0.12
+  },
+  "curves_color_R_G_B_0_to_255": [
+    [
+      0,
+      255
+    ],
+    [
+      0,
+      253
+    ],
+    [
+      0,
+      254
+    ],
+    [
+      0,
+      255
+    ]
+  ],
+  "mix": "16b ProPhoto RGB normal with 16b sky mask. Measured light in linear sRGB screen. Separate 16b PSD channels in ROMM screen space.",
+  "source_to_ROMM": [
+    [
+      0.5292757749557495,
+      0.33015793561935425,
+      0.14056704938411713
+    ],
+    [
+      0.09836982190608978,
+      0.8734634518623352,
+      0.02816641889512539
+    ],
+    [
+      0.01686832495033741,
+      0.11764939874410629,
+      0.8654637932777405
+    ]
+  ],
+  "ROMM_to_A98": [
+    [
+      1.3896288871765137,
+      -0.16946622729301453,
+      -0.22016270458698273
+    ],
+    [
+      -0.22880910336971283,
+      1.231757402420044,
+      -0.0029482597019523382
+    ],
+    [
+      -0.017633555456995964,
+      -0.09624233841896057,
+      1.1138758659362793
+    ]
+  ],
+  "order": [
+    "9742",
+    "9783",
+    "9873",
+    "9955",
+    "0139",
+    "0479"
+  ],
+  "hidden": [],
+  "layers": [
+    {
+      "id": "9742",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        0,
+        0,
+        105,
+        142
+      ],
+      "changed": 6407,
+      "max_alpha": 0.43104198575019836
+    },
+    {
+      "id": "9783",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        4178,
+        793,
+        4577,
+        1224
+      ],
+      "changed": 14658,
+      "max_alpha": 0.8985017538070679
+    },
+    {
+      "id": "9873",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        6096,
+        367,
+        7553,
+        1098
+      ],
+      "changed": 67037,
+      "max_alpha": 0.9539569616317749
+    },
+    {
+      "id": "9955",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        3550,
+        122,
+        4041,
+        633
+      ],
+      "changed": 18387,
+      "max_alpha": 0.9760826826095581
+    },
+    {
+      "id": "0139",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        6438,
+        0,
+        6944,
+        169
+      ],
+      "changed": 16931,
+      "max_alpha": 0.8272193670272827
+    },
+    {
+      "id": "0479",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        633,
+        0,
+        902,
+        509
+      ],
+      "changed": 19978,
+      "max_alpha": 0.9754632711410522
+    }
+  ],
+  "nonzero_pixels": 143398,
+  "sum_individual": 143398,
+  "size": [
+    7952,
+    5304
+  ]
+}

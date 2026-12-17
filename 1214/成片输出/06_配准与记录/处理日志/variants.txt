@@ -1,0 +1,3 @@
+Decoded DSC08845_ProPhoto_16bit.tif ProPhoto RGB [16, 16, 16] [[1741, 62804], [1697, 63098], [1786, 64812]]
+Decoded 03_Full_trails_ProPhoto_16bit.tif ProPhoto RGB [16, 16, 16] [[1741, 63843], [1697, 64096], [1786, 65258]]
+Alternate 3-trail rendering: {'9742': 0, '9783': 14658, '9873': 67037, '9955': 18387, '0139': 0, '0479': 0}

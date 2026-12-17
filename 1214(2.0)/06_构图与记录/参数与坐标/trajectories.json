@@ -1,0 +1,1766 @@
+{
+  "9457": {
+    "id": "9457",
+    "source": "C5A09457.ARW",
+    "source_angle": 8.324660951568465,
+    "mid": [
+      7439.204757108977,
+      454.730189746856
+    ],
+    "axis_angle": 164.77410522390377,
+    "raw_limits_xy": [
+      [
+        4688.322492065619,
+        1536.615242868615
+      ],
+      [
+        4670.934071602012,
+        1732.974306528468
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        7702.29146510916,
+        382.7258854523584
+      ],
+      [
+        7192.560158124269,
+        521.4642249679464
+      ]
+    ],
+    "new_frame_length": 528.275608126678,
+    "raw_length": 197.20110325663205,
+    "source_direction_deg": [
+      56.81383806221614,
+      -18.92949360046804
+    ],
+    "measured_contrast": 28.162044525146484,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 528.275608126678
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9564": {
+    "id": "9564",
+    "source": "C5A09564.ARW",
+    "source_angle": 11.724126359980366,
+    "mid": [
+      2669.264581836351,
+      279.2622956772266
+    ],
+    "axis_angle": 35.37627970873339,
+    "raw_limits_xy": [
+      [
+        2757.2313477807825,
+        3025.1930645098955
+      ],
+      [
+        3028.00989003658,
+        3107.629640421353
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        2443.7664677547814,
+        118.94891141266544
+      ],
+      [
+        2884.937573535754,
+        432.1980916694247
+      ]
+    ],
+    "new_frame_length": 541.0703634710634,
+    "raw_length": 283.18472205993885,
+    "source_direction_deg": [
+      128.7558246885222,
+      75.19598294980818
+    ],
+    "measured_contrast": 22.441102981567383,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 541.0703634710634
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9632": {
+    "id": "9632",
+    "source": "C5A09632.ARW",
+    "source_angle": 8.192428243168052,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        3748.5217842093807,
+        1562.5788213339433
+      ],
+      [
+        3789.7241592745127,
+        1742.9539962074907
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 185.02820073922499,
+    "source_direction_deg": [
+      40.961321003461144,
+      16.268517339142612
+    ],
+    "measured_contrast": 14.173892974853516,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9742": {
+    "id": "9742",
+    "source": "C5A09742.ARW",
+    "source_angle": 4.262604488008547,
+    "mid": [
+      3460.3324764395747,
+      1859.5143795158597
+    ],
+    "axis_angle": 140.63134133267351,
+    "raw_limits_xy": [
+      [
+        3789.6077416472976,
+        3532.976685581144
+      ],
+      [
+        3751.7234479931844,
+        3616.816048946237
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        3522.229503255023,
+        1808.7480419022731
+      ],
+      [
+        3398.0784212396093,
+        1910.613208633247
+      ]
+    ],
+    "new_frame_length": 160.59266667126906,
+    "raw_length": 92.00622208303629,
+    "source_direction_deg": [
+      139.97349191870686,
+      33.98904469630244
+    ],
+    "measured_contrast": 26.67954444885254,
+    "saturation_count": 0,
+    "in_v1": true,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 160.59266667126906
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 242.20402925014918
+    },
+    "exact7": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 390.15420214215897
+    }
+  },
+  "9771": {
+    "id": "9771",
+    "source": "C5A09771.ARW",
+    "source_angle": 4.918761342400921,
+    "mid": [
+      2585.6922313180644,
+      1256.955504149627
+    ],
+    "axis_angle": 3.5085848777656863,
+    "raw_limits_xy": [
+      [
+        3150.9410505105698,
+        3493.835991424469
+      ],
+      [
+        3037.360548314475,
+        3522.0010731827383
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        2685.5252409910877,
+        1263.062833935257
+      ],
+      [
+        2484.6312647394284,
+        1250.7454182700296
+      ]
+    ],
+    "new_frame_length": 201.27123319301893,
+    "raw_length": 117.03488880713616,
+    "source_direction_deg": [
+      158.85731571658476,
+      56.86292898060874
+    ],
+    "measured_contrast": 23.566776275634766,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 201.27123319301893
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 336.1319149142839
+    },
+    "exact7": {
+      "used": true,
+      "fraction": 0.4548862784303924,
+      "sky_axis_px": 325.7065924027802
+    }
+  },
+  "9783": {
+    "id": "9783",
+    "source": "C5A09783.ARW",
+    "source_angle": 6.292616587400913,
+    "mid": [
+      4997.31548384456,
+      2186.9258980699465
+    ],
+    "axis_angle": 45.039287171968006,
+    "raw_limits_xy": [
+      [
+        4752.9886764895155,
+        2974.8335057166223
+      ],
+      [
+        4615.329370245929,
+        3013.591553318222
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        5082.344513332792,
+        2272.1290684499636
+      ],
+      [
+        4913.024278015329,
+        2102.576471212521
+      ]
+    ],
+    "new_frame_length": 239.6193524387441,
+    "raw_length": 143.03824024562115,
+    "source_direction_deg": [
+      114.79008311984903,
+      0.2995984896426321
+    ],
+    "measured_contrast": 27.010610580444336,
+    "saturation_count": 0,
+    "in_v1": true,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 239.6193524387441
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 372.52586908528804
+    },
+    "exact7": {
+      "used": true,
+      "fraction": 0.3751562109472632,
+      "sky_axis_px": 239.21794810891203
+    }
+  },
+  "9788": {
+    "id": "9788",
+    "source": "C5A09788.ARW",
+    "source_angle": 9.449701041107948,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        3813.347010283571,
+        1735.247029952958
+      ],
+      [
+        3854.212516226437,
+        1947.3863670096828
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 216.05129285686024,
+    "source_direction_deg": [
+      53.24834965086243,
+      19.382178431054193
+    ],
+    "measured_contrast": 18.987401962280273,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9812": {
+    "id": "9812",
+    "source": "C5A09812.ARW",
+    "source_angle": 15.786018961596758,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2995.8056142641462,
+        1950.001653899237
+      ],
+      [
+        3217.1479522151453,
+        2230.135327780325
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 357.04072548354,
+    "source_direction_deg": [
+      37.1385641013856,
+      50.22045389612737
+    ],
+    "measured_contrast": 32.738006591796875,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9844": {
+    "id": "9844",
+    "source": "C5A09844.ARW",
+    "source_angle": 11.204482792367486,
+    "mid": [
+      3874.9815037281674,
+      201.4131987945284
+    ],
+    "axis_angle": 77.34483713831322,
+    "raw_limits_xy": [
+      [
+        3317.778817502859,
+        2594.9466829917824
+      ],
+      [
+        3518.0599834441755,
+        2757.5860987622896
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        3829.6835526794744,
+        -0.46648869245245805
+      ],
+      [
+        3918.9221183508084,
+        396.966165032592
+      ]
+    ],
+    "new_frame_length": 407.3281735671277,
+    "raw_length": 258.01763943997116,
+    "source_direction_deg": [
+      85.26696176592087,
+      52.99503270794997
+    ],
+    "measured_contrast": 27.078264236450195,
+    "saturation_count": 4,
+    "in_v1": false,
+    "explain": "上缘截断，与另一段靠近，保留原位提取",
+    "final16": {
+      "used": false,
+      "fraction": 0.8027993001749563,
+      "sky_axis_px": 407.3281735671277
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9873": {
+    "id": "9873",
+    "source": "C5A09873.ARW",
+    "source_angle": 14.60149182886304,
+    "mid": [
+      5966.156250832511,
+      2006.6274513561982
+    ],
+    "axis_angle": 20.707104804897575,
+    "raw_limits_xy": [
+      [
+        5014.799109916839,
+        2230.6924111103517
+      ],
+      [
+        4793.374435950658,
+        2488.8358672300396
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        6260.16755247609,
+        2117.806386082347
+      ],
+      [
+        5685.2238840465725,
+        1900.471799888836
+      ]
+    ],
+    "new_frame_length": 614.6499441236024,
+    "raw_length": 340.50783673366215,
+    "source_direction_deg": [
+      96.71727508868453,
+      -14.905842274164769
+    ],
+    "measured_contrast": 30.07236099243164,
+    "saturation_count": 6,
+    "in_v1": true,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 614.6499441236024
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 1107.3077785622527
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9880": {
+    "id": "9880",
+    "source": "C5A09880.ARW",
+    "source_angle": 16.88984376248169,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        3109.5229882604613,
+        1026.1181315755082
+      ],
+      [
+        3264.7310790682714,
+        1339.849842513513
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 350.0447520525704,
+    "source_direction_deg": [
+      13.060817625287086,
+      15.38395713955673
+    ],
+    "measured_contrast": 27.92613410949707,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9889": {
+    "id": "9889",
+    "source": "C5A09889.ARW",
+    "source_angle": 4.305244960891664,
+    "mid": [
+      1880.2009668217922,
+      1464.1338055372553
+    ],
+    "axis_angle": 176.06107205442208,
+    "raw_limits_xy": [
+      [
+        2846.2091229100197,
+        3667.805333953106
+      ],
+      [
+        2751.1357117530797,
+        3687.0643326535214
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        1972.832981564578,
+        1457.7508032264204
+      ],
+      [
+        1786.083453403216,
+        1470.6095859536592
+      ]
+    ],
+    "new_frame_length": 187.19170577109372,
+    "raw_length": 97.018991199226,
+    "source_direction_deg": [
+      189.61214717235785,
+      53.461845639985555
+    ],
+    "measured_contrast": 16.512357711791992,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 187.19170577109372
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 358.90428317472976
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "9955": {
+    "id": "9955",
+    "source": "C5A09955.ARW",
+    "source_angle": 7.0923880432223125,
+    "mid": [
+      4760.892673087391,
+      1945.8905547618424
+    ],
+    "axis_angle": 43.838809383430885,
+    "raw_limits_xy": [
+      [
+        4562.212084656945,
+        2923.327865767874
+      ],
+      [
+        4403.422067414483,
+        2960.266267757672
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        4858.0798992524615,
+        2039.2856184968668
+      ],
+      [
+        4664.32886540983,
+        1853.2329678448982
+      ]
+    ],
+    "new_frame_length": 268.61694781624703,
+    "raw_length": 163.05542011656564,
+    "source_direction_deg": [
+      114.27653273149787,
+      9.184366253617423
+    ],
+    "measured_contrast": 32.76505661010742,
+    "saturation_count": 0,
+    "in_v1": true,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 268.61694781624703
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 408.7656825681376
+    },
+    "exact7": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 670.8204799676984
+    }
+  },
+  "0001": {
+    "id": "0001",
+    "source": "C5A00001.ARW",
+    "source_angle": 8.397458138744765,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2748.1101068553403,
+        762.4541796081996
+      ],
+      [
+        2821.432264963972,
+        886.3984894132291
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 144.00885855674997,
+    "source_direction_deg": [
+      350.61717770180553,
+      5.288130116138936
+    ],
+    "measured_contrast": 26.995210647583008,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0002": {
+    "id": "0002",
+    "source": "C5A00002.ARW",
+    "source_angle": 9.854573696593143,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        3122.8684444470473,
+        1084.7658100099095
+      ],
+      [
+        3216.375959592666,
+        1266.0759038016408
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 204.00619565177257,
+    "source_direction_deg": [
+      15.05143969477232,
+      15.452291502324831
+    ],
+    "measured_contrast": 32.333518981933594,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0013": {
+    "id": "0013",
+    "source": "C5A00013.ARW",
+    "source_angle": 17.200996814574456,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2672.6334887672224,
+        2184.533608792447
+      ],
+      [
+        2980.255268015847,
+        2424.3684826457093
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 390.1649503218952,
+    "source_direction_deg": [
+      32.24591205000974,
+      64.85654177059521
+    ],
+    "measured_contrast": 28.529905319213867,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0025": {
+    "id": "0025",
+    "source": "C5A00025.ARW",
+    "source_angle": 8.201018812888506,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2136.1314069380437,
+        1726.8372298869563
+      ],
+      [
+        2244.5480479808925,
+        1853.9320125419817
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 167.08946907800907,
+    "source_direction_deg": [
+      333.51699277344045,
+      44.20583301230685
+    ],
+    "measured_contrast": 23.607553482055664,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0034": {
+    "id": "0034",
+    "source": "C5A00034.ARW",
+    "source_angle": 11.294135443329246,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        3554.4264402788626,
+        593.0695651782739
+      ],
+      [
+        3655.361481890865,
+        785.1853862978357
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 217.14947280889305,
+    "source_direction_deg": [
+      13.608778958035325,
+      -13.377804708475296
+    ],
+    "measured_contrast": 30.962697982788086,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0048": {
+    "id": "0048",
+    "source": "C5A00048.ARW",
+    "source_angle": 8.77377176133868,
+    "mid": [
+      3832.6499572982398,
+      100.71780567897667
+    ],
+    "axis_angle": 75.27240150840274,
+    "raw_limits_xy": [
+      [
+        3242.645162542866,
+        2519.0212801958123
+      ],
+      [
+        3409.595120361661,
+        2632.828738113213
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        3806.046970535373,
+        -0.47285313868769663
+      ],
+      [
+        3858.7850466750465,
+        200.15895867720383
+      ]
+    ],
+    "new_frame_length": 207.44741182936707,
+    "raw_length": 202.0579251530412,
+    "source_direction_deg": [
+      80.8793393456008,
+      55.27851357580617
+    ],
+    "measured_contrast": 29.806936264038086,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上缘截断，与另一段靠近，保留原位提取",
+    "final16": {
+      "used": false,
+      "fraction": 0.514621344663834,
+      "sky_axis_px": 207.44741182936707
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0048b": {
+    "id": "0048b",
+    "source": "C5A00048.ARW",
+    "source_angle": 6.468792423838617,
+    "mid": [
+      2848.4668134337703,
+      1100.5836007382554
+    ],
+    "axis_angle": 9.572609234478383,
+    "raw_limits_xy": [
+      [
+        3312.1600586378936,
+        3299.2348297197605
+      ],
+      [
+        3168.6924449832864,
+        3349.633990913479
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        2976.9576675961785,
+        1122.2852882649809
+      ],
+      [
+        2717.912675245056,
+        1078.5984786055783
+      ]
+    ],
+    "new_frame_length": 262.7029703188316,
+    "raw_length": 152.08307486246468,
+    "source_direction_deg": [
+      144.88255354673632,
+      57.80637294517032
+    ],
+    "measured_contrast": 16.803115844726562,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "完整，取同一帧的副迹",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 262.7029703188316
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 427.87501633703664
+    },
+    "exact7": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 859.3481215502745
+    }
+  },
+  "0064": {
+    "id": "0064",
+    "source": "C5A00064.ARW",
+    "source_angle": 6.81501845377612,
+    "mid": [
+      5166.577058258975,
+      836.7119262211045
+    ],
+    "axis_angle": 155.16247118717612,
+    "raw_limits_xy": [
+      [
+        4167.862740455508,
+        2249.1118250894665
+      ],
+      [
+        4130.5219035469545,
+        2404.7505668607305
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        5300.168225221948,
+        774.8685345546196
+      ],
+      [
+        5035.611777241695,
+        897.321120767878
+      ]
+    ],
+    "new_frame_length": 291.5214408658312,
+    "raw_length": 160.06597132561075,
+    "source_direction_deg": [
+      86.13866428338682,
+      17.686424432526202
+    ],
+    "measured_contrast": 30.309926986694336,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 291.5214408658312
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 484.4708439145898
+    },
+    "exact7": {
+      "used": true,
+      "fraction": 0.43214196450887277,
+      "sky_axis_px": 402.19467996740923
+    }
+  },
+  "0096": {
+    "id": "0096",
+    "source": "C5A00096.ARW",
+    "source_angle": 8.486632441709874,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2614.109699312993,
+        1589.8919658499628
+      ],
+      [
+        2729.7282832944347,
+        1727.8826044619457
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 180.03001284468849,
+    "source_direction_deg": [
+      5.5878273048043985,
+      41.332881271273784
+    ],
+    "measured_contrast": 29.075637817382812,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0116": {
+    "id": "0116",
+    "source": "C5A00116.ARW",
+    "source_angle": 9.259709698831664,
+    "mid": [
+      6306.827489572447,
+      299.66429642710864
+    ],
+    "axis_angle": 154.86394041046978,
+    "raw_limits_xy": [
+      [
+        4231.446372278842,
+        1579.6288555168387
+      ],
+      [
+        4218.4788084921165,
+        1791.2401916476247
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        6534.662104827176,
+        192.48951420854246
+      ],
+      [
+        6091.3889230350305,
+        400.47414004803613
+      ]
+    ],
+    "new_frame_length": 489.6417540666599,
+    "raw_length": 212.04188894721335,
+    "source_direction_deg": [
+      64.90340642768703,
+      0.9004787098148581
+    ],
+    "measured_contrast": 34.58293151855469,
+    "saturation_count": 2,
+    "in_v1": false,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 489.6417540666599
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0126": {
+    "id": "0126",
+    "source": "C5A00126.ARW",
+    "source_angle": 13.50832991160393,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        3438.357600003731,
+        1420.8287434401539
+      ],
+      [
+        3551.1500371483794,
+        1698.8752814874392
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 300.0659293354281,
+    "source_direction_deg": [
+      41.25453132845234,
+      21.81229528825133
+    ],
+    "measured_contrast": 35.76576614379883,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0139": {
+    "id": "0139",
+    "source": "C5A00139.ARW",
+    "source_angle": 10.78566681857852,
+    "mid": [
+      5760.008367927894,
+      1742.9699024176634
+    ],
+    "axis_angle": 14.199202195269184,
+    "raw_limits_xy": [
+      [
+        4775.156255373648,
+        2157.3705830296713
+      ],
+      [
+        4620.657680730703,
+        2353.9499956057193
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        5980.5245081912835,
+        1798.7360607099922
+      ],
+      [
+        5546.359491750616,
+        1688.8818546263547
+      ]
+    ],
+    "new_frame_length": 447.84731174140325,
+    "raw_length": 250.1321831909628,
+    "source_direction_deg": [
+      95.16357826646144,
+      -6.929350874668557
+    ],
+    "measured_contrast": 32.49537658691406,
+    "saturation_count": 0,
+    "in_v1": true,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 447.84731174140325
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 770.5647112702134
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.01374656335916021,
+      "sky_axis_px": 20.842098780816336
+    }
+  },
+  "0177": {
+    "id": "0177",
+    "source": "C5A00177.ARW",
+    "source_angle": 22.42929885622707,
+    "mid": [
+      6524.87782048774,
+      1556.0507749383653
+    ],
+    "axis_angle": 4.987893221457325,
+    "raw_limits_xy": [
+      [
+        4842.456981309369,
+        1575.0766324413685
+      ],
+      [
+        4652.356354488387,
+        2046.2454955347152
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        7081.888670151559,
+        1603.4881720246415
+      ],
+      [
+        6024.281581841716,
+        1511.18472342237
+      ]
+    ],
+    "new_frame_length": 1061.6309096630102,
+    "raw_length": 509.2338279029874,
+    "source_direction_deg": [
+      81.83542229160024,
+      -18.02803078018574
+    ],
+    "measured_contrast": 29.604320526123047,
+    "saturation_count": 535,
+    "in_v1": false,
+    "explain": "完整，亮段已做色度保护",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 1061.6309096630102
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.4016495876030992,
+      "sky_axis_px": 773.6144906965192
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0190": {
+    "id": "0190",
+    "source": "C5A00190.ARW",
+    "source_angle": 10.278948793995223,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2689.165514200662,
+        2516.3319590135616
+      ],
+      [
+        2902.842935316811,
+        2614.174047293621
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 235.0440131376181,
+    "source_direction_deg": [
+      50.64660105617676,
+      74.85710225209483
+    ],
+    "measured_contrast": 23.993526458740234,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0253": {
+    "id": "0253",
+    "source": "C5A00253.ARW",
+    "source_angle": 16.579984459026427,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2589.7865359403113,
+        1061.5891326538767
+      ],
+      [
+        2773.62661374037,
+        1324.7993185577525
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 321.0565006861886,
+    "source_direction_deg": [
+      1.1993939518434475,
+      22.0241542589039
+    ],
+    "measured_contrast": 30.3301944732666,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0274": {
+    "id": "0274",
+    "source": "C5A00274.ARW",
+    "source_angle": 10.469914588731394,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2644.2468467423005,
+        1756.787641143106
+      ],
+      [
+        2806.4168840756597,
+        1915.6440824684391
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 227.01887107568945,
+    "source_direction_deg": [
+      16.519582280830452,
+      48.07230352086477
+    ],
+    "measured_contrast": 17.670820236206055,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0316": {
+    "id": "0316",
+    "source": "C5A00316.ARW",
+    "source_angle": 7.908399121681736,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        3261.5642618116053,
+        2147.6763800438716
+      ],
+      [
+        3384.9354491534145,
+        2278.8063553406278
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 180.04353665775932,
+    "source_direction_deg": [
+      65.37261837492295,
+      47.13203912369747
+    ],
+    "measured_contrast": 27.234495162963867,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0316b": {
+    "id": "0316b",
+    "source": "C5A00316.ARW",
+    "source_angle": 3.5771637957661784,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2048.9157871467,
+        1771.8996050416092
+      ],
+      [
+        2098.7790040303003,
+        1819.6397742816985
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 69.03466303738288,
+    "source_direction_deg": [
+      333.00770792734846,
+      41.93980753683042
+    ],
+    "measured_contrast": 11.184478759765625,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0321": {
+    "id": "0321",
+    "source": "C5A00321.ARW",
+    "source_angle": 4.0834152858675745,
+    "mid": [
+      3688.732555331808,
+      700.9253072296071
+    ],
+    "axis_angle": 57.00095511833017,
+    "raw_limits_xy": [
+      [
+        3449.656838166056,
+        2788.3308332751767
+      ],
+      [
+        3542.9913105769083,
+        2806.1514268694855
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        3642.1346480861434,
+        629.1472275126341
+      ],
+      [
+        3734.8974389797163,
+        771.9946123263346
+      ]
+    ],
+    "new_frame_length": 170.32413623428437,
+    "raw_length": 95.02203364590831,
+    "source_direction_deg": [
+      106.342993667354,
+      50.813158481919174
+    ],
+    "measured_contrast": 22.13704490661621,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 170.32413623428437
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 270.84044001492686
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0401": {
+    "id": "0401",
+    "source": "C5A00401.ARW",
+    "source_angle": 10.175349791653419,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        2340.697524327378,
+        2005.2658676882822
+      ],
+      [
+        2519.894352880779,
+        2127.805043486394
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 217.11214727334857,
+    "source_direction_deg": [
+      358.79634752911045,
+      58.074435837188915
+    ],
+    "measured_contrast": 25.307207107543945,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0479": {
+    "id": "0479",
+    "source": "C5A00479.ARW",
+    "source_angle": 5.210759574004097,
+    "mid": [
+      3681.2610500124615,
+      1882.9772296505666
+    ],
+    "axis_angle": 128.165747422114,
+    "raw_limits_xy": [
+      [
+        3983.7412259280522,
+        3126.151811107822
+      ],
+      [
+        3999.0557463864498,
+        3238.134788570225
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        3741.7369062187504,
+        1806.0896820256062
+      ],
+      [
+        3620.55048454603,
+        1960.2797391062109
+      ]
+    ],
+    "new_frame_length": 196.11407203766538,
+    "raw_length": 113.02681771031982,
+    "source_direction_deg": [
+      134.86863404348844,
+      30.08225902361679
+    ],
+    "measured_contrast": 33.1972541809082,
+    "saturation_count": 6,
+    "in_v1": true,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 196.11407203766538
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 293.3167586779407
+    },
+    "exact7": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 461.59075145003476
+    }
+  },
+  "0497": {
+    "id": "0497",
+    "source": "C5A00497.ARW",
+    "source_angle": 16.825089672084317,
+    "mid": null,
+    "axis_angle": null,
+    "raw_limits_xy": [
+      [
+        3200.2260275910326,
+        1282.961626898039
+      ],
+      [
+        3377.6567058684677,
+        1603.14237407887
+      ]
+    ],
+    "visible_limits_xy": [],
+    "new_frame_length": 0.0,
+    "raw_length": 366.07795961063135,
+    "source_direction_deg": [
+      39.10679442462883,
+      23.050365608863565
+    ],
+    "measured_contrast": 32.604713439941406,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "上方越界",
+    "final16": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "final12": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  },
+  "0551": {
+    "id": "0551",
+    "source": "C5A00551.ARW",
+    "source_angle": 6.3749787149811725,
+    "mid": [
+      2134.165834710238,
+      2148.9428331967647
+    ],
+    "axis_angle": 157.55775951235384,
+    "raw_limits_xy": [
+      [
+        2337.3515810090244,
+        1156.5962557014718
+      ],
+      [
+        2365.087919123439,
+        1280.5379705864134
+      ]
+    ],
+    "visible_limits_xy": [
+      [
+        2012.2465977077802,
+        2199.279398922946
+      ],
+      [
+        2252.64153776137,
+        2099.988355709684
+      ]
+    ],
+    "new_frame_length": 260.093137873004,
+    "raw_length": 127.0382086395169,
+    "source_direction_deg": [
+      183.00535440213756,
+      38.6937250946746
+    ],
+    "measured_contrast": 19.867168426513672,
+    "saturation_count": 0,
+    "in_v1": false,
+    "explain": "完整",
+    "final16": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 260.093137873004
+    },
+    "final12": {
+      "used": true,
+      "fraction": 1.0,
+      "sky_axis_px": 465.24432697310067
+    },
+    "exact7": {
+      "used": false,
+      "fraction": 0.0,
+      "sky_axis_px": 0.0
+    }
+  }
+}

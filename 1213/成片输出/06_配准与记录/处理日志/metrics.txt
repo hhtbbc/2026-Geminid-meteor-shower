@@ -1,0 +1,29 @@
+8235 out by 59.22
+8235b out by 75.17
+8246 out by 32.69
+8248 out by 64.13
+8385 visible 1.0 angle 40.9 timebound 0.72
+8415 out by 45.24
+8542 out by 51.55
+8543 visible 1.0 angle 36.2 timebound 0.75
+8575 visible 0.9693 angle 9.0 timebound 1.35
+8619 visible 1.0 angle 132.0 timebound 0.72
+8636 out by 29.56
+8778 out by 55.45
+8953 visible 1.0 angle 19.1 timebound 0.77
+9009 out by 68.44
+9022 out by 37.66
+9067 visible 1.0 angle 31.2 timebound 0.75
+9073 out by 42.09
+9131 visible 0.4199 angle 146.9 timebound 1.63
+9153 visible 1.0 angle 16.3 timebound 0.88
+9173 out by 3.54
+9192 visible 1.0 angle 14.1 timebound 0.62
+9204 visible 1.0 angle 17.9 timebound 0.76
+9204b visible 1.0 angle 158.6 timebound 0.81
+9207 visible 1.0 angle 109.7 timebound 0.76
+9222 visible 1.0 angle 85.2 timebound 0.69
+8543b visible 1.0 angle 142.2 timebound 0.69
+8248b visible 1.0 angle 171.6 timebound 0.69
+8248c visible 1.0 angle 0.7 timebound 1.26
+summary {'matched': 17369, 'test': 3338, 'test_unique_hip': 288, 'cross_p50_68_90_95_99': [1.265, 1.794, 3.22, 4.126, 6.426], 'bright_test': 2193, 'bright_p50_68_90_95_99': [1.066, 1.48, 2.507, 3.326, 6.015], 'fov_horizontal_vertical_diagonals_deg': [94.36254403946938, 70.75083422452664, 104.7747867757707, 104.761182418723], 'fit_F_cx_cy_mean': [1307.6876867542665, 3527.651889671559, 2288.3498874140887], 'fit_F_cx_cy_std': [0.07760873890956486, 0.16163015464617098, 0.08589961204331563], 'nearest_visible_axis_pair_px_id_id': [26.885185632121512, '8953', '9204'], 'separation_to_ridge_min_px': 1495.333333333333, 'timing_excursion_for_visible_tracks_px': [0.6164015914789731, 1.6282528043790785], 'min_offframe_gap_deg': 3.5382977931930673}

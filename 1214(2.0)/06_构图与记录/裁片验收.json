@@ -1,0 +1,318 @@
+{
+ "RGBA_16bit_ProPhoto_verified": [
+  {
+   "file": "05_流星提取/01_鱼眼原位/9457.tif",
+   "sha256": "2ce31d9dded1484537419959c4d188e837b32c9e08537782087f419ee9503cec",
+   "pixels": 4680,
+   "nonempty_alpha": 1329
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9564.tif",
+   "sha256": "50f7f33c0b0757d06c9f0112bf2d8e06a7f5c7e10b5f15603a9a4475448852b3",
+   "pixels": 23760,
+   "nonempty_alpha": 2622
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9632.tif",
+   "sha256": "1585577648989bf45709a25136672360150770fba6dd24fe2fa23799988f4ea1",
+   "pixels": 8234,
+   "nonempty_alpha": 1344
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9742.tif",
+   "sha256": "836979512543e65024788e68c1abb58c17ac4bd093c1db481e21dac9a085157d",
+   "pixels": 3612,
+   "nonempty_alpha": 701
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9771.tif",
+   "sha256": "1c6ca2c699eab4b9066fa9b6e115e3a22f2cc462aa608167a4a519d981b99814",
+   "pixels": 3842,
+   "nonempty_alpha": 936
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9783.tif",
+   "sha256": "4773053a7bdce5d3ee07073ed919c2151375f98f2f05a79f74b49fff4da9c9f4",
+   "pixels": 6028,
+   "nonempty_alpha": 1068
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9788.tif",
+   "sha256": "86add00ecb4e30495198ca9c785bf9b77785a10b362b200cb9ec9ee3db7a7f16",
+   "pixels": 9917,
+   "nonempty_alpha": 1409
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9812.tif",
+   "sha256": "63f6d5aae2d913b539987a9e1357cf7917125df2e77e08a294f1dc94bcdabd75",
+   "pixels": 62720,
+   "nonempty_alpha": 2244
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9844.tif",
+   "sha256": "1bfb0008bbd252f8c83110302c6929c5e43140dab5448e1d3d8d68ec44b7fa17",
+   "pixels": 33000,
+   "nonempty_alpha": 2257
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9873.tif",
+   "sha256": "c5ea74f6c418b9ff0de444246e8ab11fab1f3b02632f3f14ae292becae45e205",
+   "pixels": 58275,
+   "nonempty_alpha": 2825
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9880.tif",
+   "sha256": "7898384411f938cabc2d082e7c541e800a34e40ab070531a99a35e758784df26",
+   "pixels": 49767,
+   "nonempty_alpha": 2864
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9889.tif",
+   "sha256": "6fcea58d4dae51ecf7eecb1ef468979d86e133ab21c5a2f8b7b509751e8ee77f",
+   "pixels": 2755,
+   "nonempty_alpha": 990
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/9955.tif",
+   "sha256": "d75f20ae7b229593335501025fff81b7f51adec27dea653b1e5ed192a69a8476",
+   "pixels": 6594,
+   "nonempty_alpha": 1159
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0001.tif",
+   "sha256": "77559cae6723591374ae647e443f6d82398d81f7b63c7246ade7bff95675bb7f",
+   "pixels": 9348,
+   "nonempty_alpha": 1056
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0002.tif",
+   "sha256": "ebaceade49c3a7bf95195ffe07e8f72dfd6aa4fc668c2466c6510d6edd4554c8",
+   "pixels": 17557,
+   "nonempty_alpha": 1201
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0013.tif",
+   "sha256": "352bef4a5d6daecf9c1894341458ea5cf5758f4c800e546610292c338907d512",
+   "pixels": 74778,
+   "nonempty_alpha": 2842
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0025.tif",
+   "sha256": "4a5c738e0e481967d482393fd998eaa1eff5c0eb3f245d31a817317d96510082",
+   "pixels": 14300,
+   "nonempty_alpha": 1388
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0034.tif",
+   "sha256": "d1d579ae9a0ff1ca6c62338ec18e4c2235278661bd2246dd4e3d3e18f1303c3a",
+   "pixels": 20055,
+   "nonempty_alpha": 1388
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0048.tif",
+   "sha256": "efaa501c0f63eff07719b1eaab2327a6a4b67a73c1e85f05edcbe69b75c05c3f",
+   "pixels": 19656,
+   "nonempty_alpha": 1548
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0048b.tif",
+   "sha256": "53ad3ddfa2242d490c73811a4f1be6a59548bc55b6fd162c8fa673010bc623b0",
+   "pixels": 8064,
+   "nonempty_alpha": 1227
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0064.tif",
+   "sha256": "e16f56d87899f661c06131312a1363ee5318976ebfefb6376ecfd8ab2fdde155",
+   "pixels": 6510,
+   "nonempty_alpha": 1178
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0096.tif",
+   "sha256": "cfab5f3c14f404eeae0bf80bf68517bf4932a01193fe8a2723879dde8fb6e3b8",
+   "pixels": 16263,
+   "nonempty_alpha": 1164
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0116.tif",
+   "sha256": "262c1ecaa21021c83eb1991fcd7aee1d64d5a3a6188023c44ad843fb9e515759",
+   "pixels": 4200,
+   "nonempty_alpha": 1271
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0126.tif",
+   "sha256": "2f9830e212aea0eadbe4d26bc737bd162febed0a3752685b027e06a6eb6863b8",
+   "pixels": 32132,
+   "nonempty_alpha": 1791
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0139.tif",
+   "sha256": "74cf42889d24be63ce9b90898e9179150ee9e654c4cce7fe196cf5617f51a823",
+   "pixels": 30929,
+   "nonempty_alpha": 1598
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0177.tif",
+   "sha256": "eecb1ef8641608d5011a4e4417f6d5196d756a3ae005d0c33b884e43222b64f3",
+   "pixels": 91845,
+   "nonempty_alpha": 3960
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0190.tif",
+   "sha256": "cb35dea3b87990cd95da3a48bafcb4b38fc6f2faa63a1dca80254ab6a976518f",
+   "pixels": 21726,
+   "nonempty_alpha": 1842
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0253.tif",
+   "sha256": "a4e1dd1db3ccf8a9f8af766f1484713d8c9bba5bbff4ef72fbeb3682feaf24f5",
+   "pixels": 49181,
+   "nonempty_alpha": 2038
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0274.tif",
+   "sha256": "c110d6fef01963a4f5d5200222a58ba49dac243e071b948bfe89e3ed32a1128a",
+   "pixels": 26732,
+   "nonempty_alpha": 1763
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0316.tif",
+   "sha256": "5ae8fdddb99f3f81de0ab670681750fdeccbaf49f18c173f688ed2d50e9486c0",
+   "pixels": 16625,
+   "nonempty_alpha": 1109
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0316b.tif",
+   "sha256": "194e67225ab7b85a5268a4aef32e3ced99c97170462cdfc0a523d286d08682cf",
+   "pixels": 2550,
+   "nonempty_alpha": 507
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0321.tif",
+   "sha256": "c203c923702cfe72c7ebf88c9377abdee388db1da12876d18b995f569468156f",
+   "pixels": 2208,
+   "nonempty_alpha": 719
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0401.tif",
+   "sha256": "6bf7fa68710a73a68967e22c0cfa37a6f5d4eedce69e817e22c8df5a98742aa6",
+   "pixels": 22500,
+   "nonempty_alpha": 1600
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0479.tif",
+   "sha256": "02cbc811cdd29ca6d37a2cf594ca1fd92efd73eaf1b87b581e30ca52bf4931ed",
+   "pixels": 2220,
+   "nonempty_alpha": 665
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0497.tif",
+   "sha256": "7737e6bf2c1ed991fd2600ec7382c7d12bdb02f7479c16f40be660344891dfeb",
+   "pixels": 57600,
+   "nonempty_alpha": 2195
+  },
+  {
+   "file": "05_流星提取/01_鱼眼原位/0551.tif",
+   "sha256": "967016ec5e8cb1e1018c90d021284fb10b11e95dbd060921ff150f7328aa1767",
+   "pixels": 4270,
+   "nonempty_alpha": 1051
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/9457.tif",
+   "sha256": "cee2e30ad3119675a5538fba217b227cddc8633fe9a3fe855e726f0662ebd295",
+   "pixels": 76708,
+   "nonempty_alpha": 10174
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/9564.tif",
+   "sha256": "cef302bf81ece119f5c8af3ac8ea7f648039605ce65fb1630a8749b71b27c640",
+   "pixels": 141760,
+   "nonempty_alpha": 10655
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/9742.tif",
+   "sha256": "b1ab5cc0dc7de06f769c685022b658476d0df2728a0682f305cd76d944918df1",
+   "pixels": 13144,
+   "nonempty_alpha": 1910
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/9771.tif",
+   "sha256": "758e15ad2307992690d58416f23b9dbef5dd1fe4741eb40aea5e993c1919a646",
+   "pixels": 5572,
+   "nonempty_alpha": 3080
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/9783.tif",
+   "sha256": "0351ac2a7818fc617a574a889aaeae6585b9cc9bc483e748bf839639b39d645a",
+   "pixels": 29583,
+   "nonempty_alpha": 3098
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/9873.tif",
+   "sha256": "cca9acdacb2731d1448cbf2d0eae9298c4e9a646d7c9998262ec2400805c345b",
+   "pixels": 132020,
+   "nonempty_alpha": 10336
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/9889.tif",
+   "sha256": "65dfded301c1be24dcb3c89fa36b64da46f340d8e057619782de1781bb5b4e3d",
+   "pixels": 6324,
+   "nonempty_alpha": 3953
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/9955.tif",
+   "sha256": "aeb09d1a3833c9360aebab99b163a1220d0c6944b48c6f2ff7cc7381f7cd7adf",
+   "pixels": 36855,
+   "nonempty_alpha": 3257
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/0048b.tif",
+   "sha256": "4534bb3d4522dcd15ebdf527209be06c3d33d8f95a2c8124dc01be8e14d2ed18",
+   "pixels": 14649,
+   "nonempty_alpha": 3963
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/0064.tif",
+   "sha256": "fa3ff10fabf149993330dc5d23271ccdd81c7da84ec94642658c25cb84f7b549",
+   "pixels": 33927,
+   "nonempty_alpha": 4022
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/0116.tif",
+   "sha256": "106803582d6eec1fe7314882b3560f9bd6015b44df19f34cbc0f333cbdcc934b",
+   "pixels": 93704,
+   "nonempty_alpha": 6699
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/0139.tif",
+   "sha256": "b1c3c9fe4763a003e92dddd78848a5ecd05984b36e3d6040ad7d8b9d84a05dad",
+   "pixels": 50976,
+   "nonempty_alpha": 5668
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/0177.tif",
+   "sha256": "4dd967a6f11d0c0cd51cfff81b3f5bc4d91327336996803658b9d02b6e4841c1",
+   "pixels": 112778,
+   "nonempty_alpha": 18397
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/0321.tif",
+   "sha256": "6caff76f49745302e19f888fe7dcd07b21b7ee6b5ba586bf4940f8ea277daf3a",
+   "pixels": 13585,
+   "nonempty_alpha": 2263
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/0479.tif",
+   "sha256": "cbb92e047a7a22f846cc99a919f0d57eae6a7c2fb5f147b3b6fce948cd5c2f8a",
+   "pixels": 19065,
+   "nonempty_alpha": 1845
+  },
+  {
+   "file": "05_流星提取/02_底图坐标/0551.tif",
+   "sha256": "2f111c9f52925a26f7c20ca2f65ef1855fbb1a57aa22ece6b3af4e7715207c53",
+   "pixels": 26180,
+   "nonempty_alpha": 3797
+  }
+ ],
+ "arrays": 140,
+ "zip_sha256": "02a514ba7fc9036d63804250f74c81ab7662f99f367515f41ed1a9eb2c50dc15"
+}

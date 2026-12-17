@@ -1,0 +1,2 @@
+已导出并验证 11 条。 inspect/subset11.tif
+Subset reproduction from the two TIFFs and embedded masks matches exactly

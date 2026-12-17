@@ -1,0 +1,8 @@
+local 133.0.6943.0 fonts true
+1 { gap: 92.3125, height: 902.5625 }
+2 { gap: 35.140625, height: 959.734375 }
+3 { gap: 34.078125, height: 960.796875 }
+4 { gap: 63.484375, height: 931.390625 }
+5 { gap: 124.703125, height: 870.171875 }
+6 { gap: 58.8125, height: 936.0625 }
+PDF 8244221 bytes, pages 6

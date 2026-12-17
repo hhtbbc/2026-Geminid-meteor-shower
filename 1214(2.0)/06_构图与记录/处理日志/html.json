@@ -1,0 +1,66 @@
+{
+  "browser": "133.0.6943.0",
+  "checks": [
+    {
+      "width": 1400,
+      "height": 2331,
+      "buttons": 29,
+      "overflow": [],
+      "links": [
+        "01_Geminids_2.0_ProPhoto_16bit.tif",
+        "02_Geminids_2.0_AdobeRGB_16bit.tif",
+        "03_Geminids_2.0_sRGB.jpg",
+        "04_Geminids_2.0_16bit.psd",
+        "06_构图与记录/06_辐射中心与轨迹编号.jpg",
+        "06_构图与记录/02_轨迹来源与取舍.csv"
+      ],
+      "rows": 36
+    },
+    {
+      "width": 390,
+      "height": 2217,
+      "buttons": 29,
+      "overflow": [],
+      "links": [
+        "01_Geminids_2.0_ProPhoto_16bit.tif",
+        "02_Geminids_2.0_AdobeRGB_16bit.tif",
+        "03_Geminids_2.0_sRGB.jpg",
+        "04_Geminids_2.0_16bit.psd",
+        "06_构图与记录/06_辐射中心与轨迹编号.jpg",
+        "06_构图与记录/02_轨迹来源与取舍.csv"
+      ],
+      "rows": 36
+    },
+    {
+      "width": 320,
+      "height": 2260,
+      "buttons": 29,
+      "overflow": [],
+      "links": [
+        "01_Geminids_2.0_ProPhoto_16bit.tif",
+        "02_Geminids_2.0_AdobeRGB_16bit.tif",
+        "03_Geminids_2.0_sRGB.jpg",
+        "04_Geminids_2.0_16bit.psd",
+        "06_构图与记录/06_辐射中心与轨迹编号.jpg",
+        "06_构图与记录/02_轨迹来源与取舍.csv"
+      ],
+      "rows": 36
+    },
+    {
+      "width": 834,
+      "height": 1964,
+      "buttons": 29,
+      "overflow": [],
+      "links": [
+        "01_Geminids_2.0_ProPhoto_16bit.tif",
+        "02_Geminids_2.0_AdobeRGB_16bit.tif",
+        "03_Geminids_2.0_sRGB.jpg",
+        "04_Geminids_2.0_16bit.psd",
+        "06_构图与记录/06_辐射中心与轨迹编号.jpg",
+        "06_构图与记录/02_轨迹来源与取舍.csv"
+      ],
+      "rows": 36
+    }
+  ],
+  "errors": []
+}

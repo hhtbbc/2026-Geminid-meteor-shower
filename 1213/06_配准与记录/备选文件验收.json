@@ -1,0 +1,120 @@
+{
+  "only_background": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "DSC08796_ProPhoto_16bit.tif",
+    "bytes": 190275607,
+    "sha256": "c89fad4f51dcdd8532e9fd64d7daf6595f29a7486f6eea47955b5520256e313c",
+    "icc": "ProPhoto RGB",
+    "icc_sha256": "9a1d3fedfe33c64d4995cbbc74a96ad36e6905aedfbdc0c31b57858a3d160de5",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        1248,
+        63819
+      ],
+      [
+        1379,
+        62990
+      ],
+      [
+        1720,
+        65180
+      ]
+    ],
+    "distinct_sample_values": [
+      59440,
+      59491,
+      61755
+    ]
+  },
+  "direction_compatible": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "11_Geminids_ProPhoto_16bit.tif",
+    "bytes": 190369696,
+    "sha256": "5281756389c9b140947f2927c569d9d5b086c4870ba038447961a9e73fe4a51f",
+    "icc": "ProPhoto RGB",
+    "icc_sha256": "9a1d3fedfe33c64d4995cbbc74a96ad36e6905aedfbdc0c31b57858a3d160de5",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        1248,
+        63819
+      ],
+      [
+        1379,
+        62990
+      ],
+      [
+        1720,
+        65180
+      ]
+    ],
+    "distinct_sample_values": [
+      60111,
+      60087,
+      62100
+    ]
+  },
+  "changed_pixels_by_layer": {
+    "8385": 7373,
+    "8543": 5494,
+    "8575": 25190,
+    "8619": 0,
+    "8953": 5526,
+    "9067": 5036,
+    "9131": 0,
+    "9153": 11626,
+    "9192": 6293,
+    "9204": 5229,
+    "9204b": 7955,
+    "9207": 4146,
+    "9222": 4260
+  },
+  "remaining_trails": [
+    "8385",
+    "8543",
+    "8575",
+    "8953",
+    "9067",
+    "9153",
+    "9192",
+    "9204",
+    "9204b",
+    "9207",
+    "9222"
+  ]
+}

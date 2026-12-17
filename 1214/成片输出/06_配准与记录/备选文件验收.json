@@ -1,0 +1,105 @@
+{
+  "only_background": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "DSC08845_ProPhoto_16bit.tif",
+    "bytes": 177556191,
+    "sha256": "ada5816993e7c154c92b773d74142cf863a1908855f1e8390befb99ab98e88fa",
+    "icc": "ProPhoto RGB",
+    "icc_sha256": "9a1d3fedfe33c64d4995cbbc74a96ad36e6905aedfbdc0c31b57858a3d160de5",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        1741,
+        62804
+      ],
+      [
+        1697,
+        63098
+      ],
+      [
+        1786,
+        64812
+      ]
+    ],
+    "distinct_sample_values": [
+      44654,
+      44854,
+      48723
+    ]
+  },
+  "complete_trails": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "03_Full_trails_ProPhoto_16bit.tif",
+    "bytes": 177652369,
+    "sha256": "7dc0e612e390a8e0225307eb0c607bd371cbbd3afe63faeeb279ceafc6ab1436",
+    "icc": "ProPhoto RGB",
+    "icc_sha256": "9a1d3fedfe33c64d4995cbbc74a96ad36e6905aedfbdc0c31b57858a3d160de5",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        1741,
+        63843
+      ],
+      [
+        1697,
+        64096
+      ],
+      [
+        1786,
+        65258
+      ]
+    ],
+    "distinct_sample_values": [
+      48748,
+      49328,
+      53319
+    ]
+  },
+  "changed_pixels_by_layer": {
+    "9742": 0,
+    "9783": 14658,
+    "9873": 67037,
+    "9955": 18387,
+    "0139": 0,
+    "0479": 0
+  },
+  "remaining_trails": [
+    "9783",
+    "9873",
+    "9955"
+  ]
+}

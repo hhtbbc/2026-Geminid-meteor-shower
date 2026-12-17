@@ -1,0 +1,318 @@
+{
+  "preset": {
+    "vignette": 0.37,
+    "sky_level": 0.0142,
+    "sky_pow": 1.61,
+    "sky_sat": 1.04,
+    "skyred": 0.963,
+    "skyblue": 1.085,
+    "contrast": 1.6,
+    "stars": 1.39,
+    "stcolor": 0.66,
+    "land_gain": 1.255,
+    "meteor": 0.855,
+    "mcolor": 0.82,
+    "mpow": 1.035,
+    "spot_pow": 1.13,
+    "starcurve": 1.21,
+    "land_sat": 0.69,
+    "shadow": 0.00116,
+    "context": "winter",
+    "roll": 2.04,
+    "sky_floor": 0.00072,
+    "shoulder": 1.4,
+    "land_level": 0.0315,
+    "land_pow": 1.295,
+    "shadowblue": 0.14,
+    "shadowred": 0.045,
+    "neutral": 0.12,
+    "individual_exposure": {
+      "0177": 0.535,
+      "9771": 1.4,
+      "0321": 1.54,
+      "0048b": 1.23,
+      "0551": 1.23,
+      "9742": 1.16,
+      "9889": 1.19,
+      "9783": 1.16,
+      "9457": 1.07,
+      "9564": 1.14,
+      "0139": 1.1,
+      "9873": 1.01,
+      "0064": 0.94,
+      "0116": 0.86
+    }
+  },
+  "curves_color_R_G_B_0_to_255": [
+    [
+      0,
+      255
+    ],
+    [
+      0,
+      253
+    ],
+    [
+      0,
+      254
+    ],
+    [
+      0,
+      255
+    ]
+  ],
+  "mix": "16b ProPhoto RGB normal with 16b sky mask. Measured light in linear sRGB screen. Separate 16b PSD channels in ROMM screen space.",
+  "source_to_ROMM": [
+    [
+      0.5292757749557495,
+      0.33015793561935425,
+      0.14056704938411713
+    ],
+    [
+      0.09836982190608978,
+      0.8734634518623352,
+      0.02816641889512539
+    ],
+    [
+      0.01686832495033741,
+      0.11764939874410629,
+      0.8654637932777405
+    ]
+  ],
+  "ROMM_to_A98": [
+    [
+      1.3896288871765137,
+      -0.16946622729301453,
+      -0.22016270458698273
+    ],
+    [
+      -0.22880910336971283,
+      1.231757402420044,
+      -0.0029482597019523382
+    ],
+    [
+      -0.017633555456995964,
+      -0.09624233841896057,
+      1.1138758659362793
+    ]
+  ],
+  "order": [
+    "9457",
+    "9564",
+    "9742",
+    "9771",
+    "9783",
+    "9873",
+    "9889",
+    "9955",
+    "0048b",
+    "0064",
+    "0116",
+    "0139",
+    "0177",
+    "0321",
+    "0479",
+    "0551"
+  ],
+  "hidden": [],
+  "layers": [
+    {
+      "id": "9457",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        7194,
+        377,
+        7701,
+        527
+      ],
+      "changed": 10174,
+      "max_alpha": 0.7667616605758667
+    },
+    {
+      "id": "9564",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        2443,
+        117,
+        2885,
+        436
+      ],
+      "changed": 10655,
+      "max_alpha": 0.8518384099006653
+    },
+    {
+      "id": "9742",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        3399,
+        1807,
+        3522,
+        1912
+      ],
+      "changed": 1910,
+      "max_alpha": 0.8149637579917908
+    },
+    {
+      "id": "9771",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        2486,
+        1244,
+        2684,
+        1271
+      ],
+      "changed": 3080,
+      "max_alpha": 0.6374937295913696
+    },
+    {
+      "id": "9783",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        4913,
+        2101,
+        5082,
+        2273
+      ],
+      "changed": 3098,
+      "max_alpha": 0.907601535320282
+    },
+    {
+      "id": "9873",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        5687,
+        1897,
+        6260,
+        2124
+      ],
+      "changed": 10336,
+      "max_alpha": 0.9540659785270691
+    },
+    {
+      "id": "9889",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        1787,
+        1449,
+        1972,
+        1482
+      ],
+      "changed": 3953,
+      "max_alpha": 0.7899280190467834
+    },
+    {
+      "id": "9955",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        4665,
+        1852,
+        4858,
+        2040
+      ],
+      "changed": 3257,
+      "max_alpha": 0.9622321724891663
+    },
+    {
+      "id": "0048b",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        2720,
+        1072,
+        2976,
+        1128
+      ],
+      "changed": 3963,
+      "max_alpha": 0.6126340627670288
+    },
+    {
+      "id": "0064",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        5037,
+        772,
+        5299,
+        900
+      ],
+      "changed": 4022,
+      "max_alpha": 0.9530461430549622
+    },
+    {
+      "id": "0116",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        6092,
+        191,
+        6533,
+        402
+      ],
+      "changed": 6699,
+      "max_alpha": 0.9591449499130249
+    },
+    {
+      "id": "0139",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        5548,
+        1686,
+        5979,
+        1803
+      ],
+      "changed": 5668,
+      "max_alpha": 0.9187114238739014
+    },
+    {
+      "id": "0177",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        6026,
+        1508,
+        7079,
+        1611
+      ],
+      "changed": 18397,
+      "max_alpha": 0.9743975400924683
+    },
+    {
+      "id": "0321",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        3642,
+        630,
+        3736,
+        772
+      ],
+      "changed": 2263,
+      "max_alpha": 0.7824531197547913
+    },
+    {
+      "id": "0479",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        3620,
+        1806,
+        3742,
+        1960
+      ],
+      "changed": 1845,
+      "max_alpha": 0.9524187445640564
+    },
+    {
+      "id": "0551",
+      "visible": true,
+      "nonzero_box_xyxy_inclusive": [
+        2014,
+        2095,
+        2251,
+        2204
+      ],
+      "changed": 3797,
+      "max_alpha": 0.8008171916007996
+    }
+  ],
+  "nonzero_pixels": 93117,
+  "sum_individual": 93117,
+  "size": [
+    7952,
+    5304
+  ]
+}

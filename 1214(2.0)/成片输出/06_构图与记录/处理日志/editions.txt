@@ -1,0 +1,4 @@
+Decoded 12_角距64pct_ProPhoto_16bit.tif ProPhoto RGB [16, 16, 16] [[1741, 62804], [1697, 63098], [1786, 64812]]
+Decoded 07_保留原角距_ProPhoto_16bit.tif ProPhoto RGB [16, 16, 16] [[1741, 63742], [1697, 64108], [1786, 64936]]
+Decoded DSC08845_ProPhoto_16bit.tif ProPhoto RGB [16, 16, 16] [[1741, 62804], [1697, 63098], [1786, 64812]]
+Finished alternate editions

@@ -1,0 +1,6 @@
+9742 deconv 1.304 125 flux ratio 0.9906 peak 922.9
+9783 deconv 1.266 113 flux ratio 0.9949 peak 13965.2
+9873 deconv 1.442 121 flux ratio 0.9972 peak 25738.8
+9955 deconv 1.235 118 flux ratio 0.994 peak 29956.1
+0139 deconv 1.17 136 flux ratio 0.9941 peak 9244.0
+0479 deconv 1.105 150 flux ratio 0.9941 peak 32344.5

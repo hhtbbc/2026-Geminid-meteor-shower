@@ -1,0 +1,746 @@
+{
+  "8235": {
+    "FileName": "C5A08235.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 21:41:35",
+    "SubsecTimeOriginal": "077",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      20,
+      1
+    ],
+    "ISOSpeedRatings": 8000,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8246": {
+    "FileName": "C5A08246.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 21:44:28",
+    "SubsecTimeOriginal": "579",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8248": {
+    "FileName": "C5A08248.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 21:44:40",
+    "SubsecTimeOriginal": "013",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8385": {
+    "FileName": "C5A08385.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 21:57:42",
+    "SubsecTimeOriginal": "979",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8415": {
+    "FileName": "C5A08415.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:00:34",
+    "SubsecTimeOriginal": "463",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8542": {
+    "FileName": "C5A08542.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:12:40",
+    "SubsecTimeOriginal": "178",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8543": {
+    "FileName": "C5A08543.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:12:45",
+    "SubsecTimeOriginal": "891",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8575": {
+    "FileName": "C5A08575.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:15:48",
+    "SubsecTimeOriginal": "671",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8619": {
+    "FileName": "C5A08619.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:20:00",
+    "SubsecTimeOriginal": "122",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8636": {
+    "FileName": "C5A08636.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:21:37",
+    "SubsecTimeOriginal": "270",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8778": {
+    "FileName": "C5A08778.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:35:08",
+    "SubsecTimeOriginal": "833",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8953": {
+    "FileName": "C5A08953.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:51:48",
+    "SubsecTimeOriginal": "918",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9009": {
+    "FileName": "C5A09009.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:57:08",
+    "SubsecTimeOriginal": "987",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9022": {
+    "FileName": "C5A09022.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 22:58:23",
+    "SubsecTimeOriginal": "367",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9067": {
+    "FileName": "C5A09067.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:02:40",
+    "SubsecTimeOriginal": "520",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9073": {
+    "FileName": "C5A09073.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:03:14",
+    "SubsecTimeOriginal": "810",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9131": {
+    "FileName": "C5A09131.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:08:46",
+    "SubsecTimeOriginal": "273",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9153": {
+    "FileName": "C5A09153.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:10:51",
+    "SubsecTimeOriginal": "980",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9173": {
+    "FileName": "C5A09173.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:12:46",
+    "SubsecTimeOriginal": "285",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9192": {
+    "FileName": "C5A09192.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:14:34",
+    "SubsecTimeOriginal": "894",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9204": {
+    "FileName": "C5A09204.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:15:43",
+    "SubsecTimeOriginal": "456",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9207": {
+    "FileName": "C5A09207.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:16:00",
+    "SubsecTimeOriginal": "600",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "9222": {
+    "FileName": "C5A09222.ARW",
+    "Model": "ILCE-7CM2",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "----",
+    "DateTimeOriginal": "2026:12:13 23:17:26",
+    "SubsecTimeOriginal": "337",
+    "OffsetTimeOriginal": "+09:00",
+    "ExposureTime": [
+      5,
+      1
+    ],
+    "ISOSpeedRatings": 25600,
+    "FNumber": [
+      0,
+      10
+    ],
+    "FocalLength": [
+      0,
+      10
+    ],
+    "PixelXDimension": 7008,
+    "PixelYDimension": 4672,
+    "sensor": [
+      4688,
+      7040
+    ],
+    "compression": 1,
+    "bps": 14
+  },
+  "8796": {
+    "FileName": "DSC08796.ARW",
+    "Model": "ILCE-7RM3",
+    "Orientation": 1,
+    "GPS": false,
+    "LensModel": "E 17-28mm F2.8-2.8",
+    "DateTimeOriginal": "2026:12:13 23:33:30",
+    "SubsecTimeOriginal": null,
+    "OffsetTimeOriginal": "+08:00",
+    "ExposureTime": [
+      15,
+      1
+    ],
+    "ISOSpeedRatings": 6400,
+    "FNumber": [
+      28,
+      10
+    ],
+    "FocalLength": [
+      170,
+      10
+    ],
+    "PixelXDimension": 7952,
+    "PixelYDimension": 5304,
+    "sensor": [
+      5320,
+      8000
+    ],
+    "compression": 1,
+    "bps": 14
+  }
+}

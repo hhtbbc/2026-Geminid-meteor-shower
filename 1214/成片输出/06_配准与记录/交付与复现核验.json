@@ -1,0 +1,139 @@
+{
+  "original_count": 35,
+  "fish_count": 34,
+  "base": "DSC08845.ARW",
+  "retained": 36,
+  "offframe": 30,
+  "incorporated": [
+    "9742",
+    "9783",
+    "9873",
+    "9955",
+    "0139",
+    "0479"
+  ],
+  "other_screened_windows": 34,
+  "calibration_check_sha256": "9e8c0f92573a39cffb6ca053ff88b681f72e2f41017a80bfda6ce35627bf201e",
+  "replay": {
+    "refit_from_original_zip": {
+      "refit": true,
+      "redetected_seed_count": 62,
+      "through_extraction_only": true,
+      "calibration_and_plates_identical": true,
+      "ICRS_max_abs_diff_deg": 1.4210854715202004e-14,
+      "observed_xy_differences": 0,
+      "reproduced_npz_files_with_identical_arrays": 114,
+      "arrays_in_npz": 960,
+      "max_abs_roundoff_by_record": {
+        "angles": 0.0,
+        "nearfield": 1.8189894035458565e-12,
+        "audit-records": 1.4210854715202004e-14,
+        "audit-report": 0,
+        "multichannel": 0,
+        "projection-test": 0,
+        "checked": 0,
+        "clip-samples": 0,
+        "end-contrast": 0,
+        "psfmatch": 0.0
+      }
+    },
+    "reused_calibration": {
+      "refit": false,
+      "redetected_seed_count": null,
+      "through_extraction_only": false,
+      "calibration_and_plates_identical": true,
+      "ICRS_max_abs_diff_deg": 2.842170943040401e-14,
+      "observed_xy_differences": 0,
+      "reproduced_npz_files_with_identical_arrays": 120,
+      "arrays_in_npz": 990,
+      "max_abs_roundoff_by_record": {
+        "angles": 0.0,
+        "nearfield": 9.094947017729282e-13,
+        "audit-records": 2.842170943040401e-14,
+        "audit-report": 0,
+        "multichannel": 0,
+        "projection-test": 0,
+        "checked": 0,
+        "clip-samples": 0,
+        "end-contrast": 0,
+        "psfmatch": 0.0
+      },
+      "six_files_byte_identical_sha256": {
+        "01_Geminids_ProPhoto_16bit.tif": "9e5a8cc01765246774009fb309083030c8b835de549f876523e75eef2bf5af89",
+        "02_Geminids_AdobeRGB_16bit.tif": "6c6630713b81b80d74b3756809899a73f6967404ff32ed2f1539c4f82ffa822c",
+        "03_Geminids_sRGB.jpg": "4a70a4f5160c6db3dae8398b277b9b5c66012a39b56d0354a3619ee6afc102eb",
+        "04_Geminids_16bit.psd": "a512f60993d9f921b38af39ac91c7b8978114a0f2aab7fcf89c07b714f8beff3",
+        "03_Full_trails_ProPhoto_16bit.tif": "7dc0e612e390a8e0225307eb0c607bd371cbbd3afe63faeeb279ceafc6ab1436",
+        "DSC08845_ProPhoto_16bit.tif": "ada5816993e7c154c92b773d74142cf863a1908855f1e8390befb99ab98e88fa"
+      },
+      "byte_identical_cuts": 42
+    },
+    "full_from_raw_with_refit": {
+      "refit": true,
+      "redetected_seed_count": 62,
+      "through_extraction_only": false,
+      "calibration_and_plates_identical": true,
+      "ICRS_max_abs_diff_deg": 2.842170943040401e-14,
+      "observed_xy_differences": 0,
+      "reproduced_npz_files_with_identical_arrays": 120,
+      "arrays_in_npz": 990,
+      "max_abs_roundoff_by_record": {
+        "angles": 0.0,
+        "nearfield": 9.094947017729282e-13,
+        "audit-records": 2.842170943040401e-14,
+        "audit-report": 0,
+        "multichannel": 0,
+        "projection-test": 0,
+        "checked": 0,
+        "clip-samples": 0,
+        "end-contrast": 0,
+        "psfmatch": 0.0
+      },
+      "six_files_byte_identical_sha256": {
+        "01_Geminids_ProPhoto_16bit.tif": "9e5a8cc01765246774009fb309083030c8b835de549f876523e75eef2bf5af89",
+        "02_Geminids_AdobeRGB_16bit.tif": "6c6630713b81b80d74b3756809899a73f6967404ff32ed2f1539c4f82ffa822c",
+        "03_Geminids_sRGB.jpg": "4a70a4f5160c6db3dae8398b277b9b5c66012a39b56d0354a3619ee6afc102eb",
+        "04_Geminids_16bit.psd": "a512f60993d9f921b38af39ac91c7b8978114a0f2aab7fcf89c07b714f8beff3",
+        "03_Full_trails_ProPhoto_16bit.tif": "7dc0e612e390a8e0225307eb0c607bd371cbbd3afe63faeeb279ceafc6ab1436",
+        "DSC08845_ProPhoto_16bit.tif": "ada5816993e7c154c92b773d74142cf863a1908855f1e8390befb99ab98e88fa"
+      },
+      "byte_identical_cuts": 42
+    }
+  },
+  "nonzero_mask_components": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "files": {
+    "HTML_embedded_jpegs": 114,
+    "PDF_page_image_counts": [
+      1,
+      1,
+      9,
+      9,
+      30,
+      30,
+      4
+    ],
+    "JPEG_files_decoded": 22
+  },
+  "csv_record_counts": {
+    "05_其他信号排查.csv": 34,
+    "03_单帧解算与误差.csv": 35,
+    "01_全部素材与EXIF.csv": 35,
+    "04_恒星配对明细.csv": 5181,
+    "02_流星来源与映射.csv": 36,
+    "裁片坐标.csv": 42
+  },
+  "PSD_and_TIFFs_verified": true,
+  "number_of_transparent_crop_tiffs": 42,
+  "checked_float_archives": 120,
+  "three_layer_export_identical_pixels": true,
+  "master_reconstruction_identical_buffers": 15,
+  "mobile_import_requested": false,
+  "phone_connected": false
+}

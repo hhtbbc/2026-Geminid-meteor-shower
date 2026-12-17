@@ -1,0 +1,169 @@
+{
+  "final12": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "12_角距64pct_ProPhoto_16bit.tif",
+    "bytes": 177666255,
+    "sha256": "5d694d1164ebe39c5d8edd390dd90083e37fc03839f1105820976358b7c111fc",
+    "icc": "ProPhoto RGB",
+    "icc_sha256": "9a1d3fedfe33c64d4995cbbc74a96ad36e6905aedfbdc0c31b57858a3d160de5",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        1741,
+        62804
+      ],
+      [
+        1697,
+        63098
+      ],
+      [
+        1786,
+        64812
+      ]
+    ],
+    "distinct_sample_values": [
+      49800,
+      50319,
+      54551
+    ],
+    "changed_pixels": 123512,
+    "min_vertical_skyline_clearance": 419.5,
+    "meteor_count": 12,
+    "trails": [
+      "9742",
+      "9771",
+      "9783",
+      "9873",
+      "9889",
+      "9955",
+      "0048b",
+      "0064",
+      "0139",
+      "0321",
+      "0479",
+      "0551"
+    ]
+  },
+  "exact7": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "07_保留原角距_ProPhoto_16bit.tif",
+    "bytes": 177619852,
+    "sha256": "77e2592d8d9827941a0ce9979b61a4b3225372e0b68be662efb7ac91b784437f",
+    "icc": "ProPhoto RGB",
+    "icc_sha256": "9a1d3fedfe33c64d4995cbbc74a96ad36e6905aedfbdc0c31b57858a3d160de5",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        1741,
+        63742
+      ],
+      [
+        1697,
+        64108
+      ],
+      [
+        1786,
+        64936
+      ]
+    ],
+    "distinct_sample_values": [
+      47863,
+      48300,
+      52259
+    ],
+    "changed_pixels": 105284,
+    "min_vertical_skyline_clearance": 4.5,
+    "meteor_count": 7,
+    "trails": [
+      "9742",
+      "9771",
+      "9783",
+      "9955",
+      "0048b",
+      "0064",
+      "0479"
+    ]
+  },
+  "plain16": {
+    "format": "TIFF",
+    "width": 7952,
+    "height": 5304,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "channels": 3,
+    "compression": "ADOBE_DEFLATE",
+    "predictor": "HORIZONTAL",
+    "orientation": 1,
+    "photometric": "RGB",
+    "data_type": "uint16",
+    "strip_count": 83,
+    "filename": "DSC08845_ProPhoto_16bit.tif",
+    "bytes": 177556191,
+    "sha256": "ada5816993e7c154c92b773d74142cf863a1908855f1e8390befb99ab98e88fa",
+    "icc": "ProPhoto RGB",
+    "icc_sha256": "9a1d3fedfe33c64d4995cbbc74a96ad36e6905aedfbdc0c31b57858a3d160de5",
+    "full_decodes": [
+      "tifffile == master buffer",
+      "OpenCV == tifffile"
+    ],
+    "minmax": [
+      [
+        1741,
+        62804
+      ],
+      [
+        1697,
+        63098
+      ],
+      [
+        1786,
+        64812
+      ]
+    ],
+    "distinct_sample_values": [
+      44654,
+      44854,
+      48723
+    ],
+    "changed_pixels": 0,
+    "min_vertical_skyline_clearance": null,
+    "meteor_count": 0
+  }
+}

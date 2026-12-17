@@ -1,0 +1,7 @@
+0 of 5304 time 0.68
+960 of 5304 time 4.6
+1920 of 5304 time 8.53
+2880 of 5304 time 12.44
+3840 of 5304 time 16.4
+4800 of 5304 time 20.38
+Finished layers 22.167952299118042

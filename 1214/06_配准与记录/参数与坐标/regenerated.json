@@ -1,0 +1,152 @@
+{
+  "comp16": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "adb16": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "bg16": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "land16": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "sky16": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "matte16": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 42177408,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "terrain": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "restored": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "diffuse": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "stars": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "winter": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 42177408,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "aligned": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "linearDCB": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "linearDHT": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  },
+  "proofafter": {
+    "max_error": 0.0,
+    "at": [
+      0
+    ],
+    "nonidentical": 0,
+    "count": 126532224,
+    "mean_absolute_error": 0.0,
+    "above_one": 0
+  }
+}

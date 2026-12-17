@@ -1,0 +1,133 @@
+{
+  "canvas": {
+    "total_pixels": 42177408,
+    "unchanged_pixels": 42034010,
+    "changed_pixels": 143398,
+    "max_overlap": 1,
+    "at_or_below_ridge": 0,
+    "exact_changed_area_equals_masks": true,
+    "off_mask_changes": 0
+  },
+  "traces": {
+    "9742": {
+      "total_cross_sections": 101,
+      "kept_bright_sections": 97,
+      "axis_step_px": 1.0,
+      "transverse_step_px": 0.25,
+      "exclude_baseline_if_brighter_than": 0.15,
+      "min_peak_fraction": 0.4,
+      "centroid_abs_offset_p50_p95_p100_px": [
+        0.12413215167579854,
+        0.24449082551110984,
+        0.2730863068476181
+      ],
+      "linear_difference_fwhm_px_p25_p50_p75": [
+        5.529873467981815,
+        5.826765283942223,
+        6.408862113952637
+      ],
+      "median_signed_offset_px": 0.12413215167579854,
+      "median_reference_fwhm_px": 3.739666458974221
+    },
+    "9783": {
+      "total_cross_sections": 578,
+      "kept_bright_sections": 288,
+      "axis_step_px": 1.0,
+      "transverse_step_px": 0.25,
+      "exclude_baseline_if_brighter_than": 0.15,
+      "min_peak_fraction": 0.4,
+      "centroid_abs_offset_p50_p95_p100_px": [
+        0.0823326418590157,
+        0.3052154293877287,
+        0.36017988104717036
+      ],
+      "linear_difference_fwhm_px_p25_p50_p75": [
+        4.134146735072136,
+        4.425452457275242,
+        5.326422117650509
+      ],
+      "median_signed_offset_px": 0.016868709158361465,
+      "median_reference_fwhm_px": 3.508050475612028
+    },
+    "9873": {
+      "total_cross_sections": 1620,
+      "kept_bright_sections": 876,
+      "axis_step_px": 1.0,
+      "transverse_step_px": 0.25,
+      "exclude_baseline_if_brighter_than": 0.15,
+      "min_peak_fraction": 0.4,
+      "centroid_abs_offset_p50_p95_p100_px": [
+        0.2770808933974114,
+        0.6964437332972006,
+        1.0368041295708739
+      ],
+      "linear_difference_fwhm_px_p25_p50_p75": [
+        6.267923357896507,
+        6.7741203755140305,
+        7.995038578286767
+      ],
+      "median_signed_offset_px": 0.04798170132738025,
+      "median_reference_fwhm_px": 4.055030159425282
+    },
+    "9955": {
+      "total_cross_sections": 703,
+      "kept_bright_sections": 480,
+      "axis_step_px": 1.0,
+      "transverse_step_px": 0.25,
+      "exclude_baseline_if_brighter_than": 0.15,
+      "min_peak_fraction": 0.4,
+      "centroid_abs_offset_p50_p95_p100_px": [
+        0.06937194914383596,
+        0.20692018149301605,
+        0.24568708427110172
+      ],
+      "linear_difference_fwhm_px_p25_p50_p75": [
+        5.12654888862744,
+        5.562238119542599,
+        6.079559691948816
+      ],
+      "median_signed_offset_px": 0.012751727796425171,
+      "median_reference_fwhm_px": 3.678416570417671
+    },
+    "0139": {
+      "total_cross_sections": 410,
+      "kept_bright_sections": 359,
+      "axis_step_px": 1.0,
+      "transverse_step_px": 0.25,
+      "exclude_baseline_if_brighter_than": 0.15,
+      "min_peak_fraction": 0.4,
+      "centroid_abs_offset_p50_p95_p100_px": [
+        0.09354389144406021,
+        0.36098203332290774,
+        0.4045582753531284
+      ],
+      "linear_difference_fwhm_px_p25_p50_p75": [
+        5.694211793132126,
+        5.935396581888199,
+        6.183487296104431
+      ],
+      "median_signed_offset_px": 0.040622297192700794,
+      "median_reference_fwhm_px": 3.909828254370097
+    },
+    "0479": {
+      "total_cross_sections": 555,
+      "kept_bright_sections": 421,
+      "axis_step_px": 1.0,
+      "transverse_step_px": 0.25,
+      "exclude_baseline_if_brighter_than": 0.15,
+      "min_peak_fraction": 0.4,
+      "centroid_abs_offset_p50_p95_p100_px": [
+        0.09819605370317283,
+        0.16034226604939616,
+        0.17198967466444806
+      ],
+      "linear_difference_fwhm_px_p25_p50_p75": [
+        6.898053042590618,
+        7.242010071873665,
+        7.940310465171933
+      ],
+      "median_signed_offset_px": 0.03497845437464221,
+      "median_reference_fwhm_px": 3.828208147768436
+    }
+  }
+}

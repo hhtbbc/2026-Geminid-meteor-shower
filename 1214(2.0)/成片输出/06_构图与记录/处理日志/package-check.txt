@@ -1,0 +1,12 @@
+exif
+geometry
+skyline
+reference
+highlight
+selections
+master
+layers16
+delivercuts
+verify16
+alternate
+字节一致 8 / 8 文件位置 1214(2.0)/.work/package-check/成片输出

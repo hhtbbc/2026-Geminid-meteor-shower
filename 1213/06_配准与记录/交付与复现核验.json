@@ -1,0 +1,33 @@
+{
+  "calibration_check_sha256": "86502d656357729f66b8974e0f876d601079c16c1e880d18061ffb9c3f5dca73",
+  "reproduced_npz_files_with_identical_arrays": 107,
+  "ICRS_max_abs_diff_deg": 2.842170943040401e-14,
+  "observed_xy_differences": 0,
+  "nonzero_mask_components": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "HTML_embedded_jpegs": 94,
+  "PDF_page_image_counts": [
+    1,
+    1,
+    21,
+    18,
+    24,
+    10
+  ],
+  "PSD_and_TIFFs_verified": true,
+  "number_of_transparent_crop_tiffs": 44,
+  "mobile_import_requested": false
+}

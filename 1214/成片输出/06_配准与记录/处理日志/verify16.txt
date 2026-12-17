@@ -1,0 +1,9 @@
+Intact: 35 ARWs and archive match extraction digests
+Decoded 01_Geminids_ProPhoto_16bit.tif ProPhoto RGB [16, 16, 16] [[1741, 63843], [1697, 64096], [1786, 65258]]
+Decoded 02_Geminids_AdobeRGB_16bit.tif Adobe RGB (1998) compatible [16, 16, 16] [[3563, 63875], [3514, 64400], [3617, 65439]]
+Cross-profile {'tool': 'LittleCMS, RGB16, relative colorimetric, no optimisation', 'pixel_count': 439722, 'sRGB_difference_16bit_percentile_50_95_99_100': [1.0, 6.0, 10.0, 20.0], 'ProPhoto_to_Adobe_code_error_50_95_99_100': [1.0, 4.0, 6.0, 10.0]}
+JPEG OK 0.558556103463415
+PSD flat composite, curves, layer order checked
+Decoded actual sky, land, sky mask
+PSD reblend code error 1 changed pixels 143398 outside masks 0
+Verified

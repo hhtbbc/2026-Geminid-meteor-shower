@@ -1,0 +1,62 @@
+{
+  "9742": {
+    "brightest_background_inside_mask_xy": [
+      45,
+      64
+    ],
+    "nearest_catalog_star": 45325,
+    "separation_from_star_px": 55.33916304267396,
+    "vertical_clearance_final_px": 3014.5,
+    "pixels": 6407
+  },
+  "9783": {
+    "brightest_background_inside_mask_xy": [
+      4420,
+      1043
+    ],
+    "nearest_catalog_star": 37243,
+    "separation_from_star_px": 0.8283601602870312,
+    "vertical_clearance_final_px": 2096.5,
+    "pixels": 14658
+  },
+  "9873": {
+    "brightest_background_inside_mask_xy": [
+      7115,
+      874
+    ],
+    "nearest_catalog_star": 30324,
+    "separation_from_star_px": 0.5225150019565392,
+    "vertical_clearance_final_px": 2266.5,
+    "pixels": 67037
+  },
+  "9955": {
+    "brightest_background_inside_mask_xy": [
+      3592,
+      173
+    ],
+    "nearest_catalog_star": 37053,
+    "separation_from_star_px": 0.8738108936823165,
+    "vertical_clearance_final_px": 2532.5,
+    "pixels": 18387
+  },
+  "0139": {
+    "brightest_background_inside_mask_xy": [
+      6454,
+      5
+    ],
+    "nearest_catalog_star": 30238,
+    "separation_from_star_px": 81.88773780661343,
+    "vertical_clearance_final_px": 3049.5,
+    "pixels": 16931
+  },
+  "0479": {
+    "brightest_background_inside_mask_xy": [
+      671,
+      439
+    ],
+    "nearest_catalog_star": 44818,
+    "separation_from_star_px": 0.9258476304569528,
+    "vertical_clearance_final_px": 2732.5,
+    "pixels": 19978
+  }
+}
